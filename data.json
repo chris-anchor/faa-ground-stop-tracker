@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 20:27 UTC",
+  "generatedAt": "2026-11-28 20:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,14 +25,14 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-26T12:52:22Z",
+    "updated": "2026-11-28T20:16:00Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-11-28T20:27:52Z",
+    "updated": "2026-11-28T20:36:56Z",
     "delays_today": 15167,
     "delays_us": 2546,
     "cancellations_today": 552,
