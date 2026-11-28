@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28 21:52 UTC",
+  "generatedAt": "2026-11-28 21:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,18 +25,25 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-28T21:41:00Z",
+    "updated": "2026-11-28T21:54:28Z",
     "groundStops": [],
     "airportClosures": [],
-    "groundDelays": [],
-    "itemCount": 7
+    "groundDelays": [
+      {
+        "airport": "DEN",
+        "reason": "wind",
+        "average": 16.0,
+        "max": 97
+      }
+    ],
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-11-28T21:52:34Z",
+    "updated": "2026-11-28T21:59:54Z",
     "delays_today": 16197,
     "delays_us": 3080,
-    "cancellations_today": 567,
-    "cancellations_us": 89,
+    "cancellations_today": 570,
+    "cancellations_us": 90,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
