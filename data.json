@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 18:26 UTC",
+  "generatedAt": "2026-11-29 18:35 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-29T18:17:00Z",
+    "updated": "2026-11-29T18:25:00Z",
     "groundStops": [
       {
         "airport": "AUS",
@@ -46,10 +46,10 @@
     "itemCount": 17
   },
   "flightaware": {
-    "updated": "2026-11-29T18:26:22Z",
+    "updated": "2026-11-29T18:35:34Z",
     "delays_today": 14226,
     "delays_us": 2675,
-    "cancellations_today": 496,
+    "cancellations_today": 501,
     "cancellations_us": 71,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
