@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29 18:00 UTC",
+  "generatedAt": "2026-11-29 18:15 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-29T17:55:00Z",
-    "groundStops": [],
+    "updated": "2026-11-29T18:08:04Z",
+    "groundStops": [
+      {
+        "airport": "AUS",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-11-29T19:00:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -36,14 +43,14 @@
         "max": 213
       }
     ],
-    "itemCount": 15
+    "itemCount": 16
   },
   "flightaware": {
-    "updated": "2026-11-29T18:00:32Z",
+    "updated": "2026-11-29T18:15:54Z",
     "delays_today": 13823,
-    "delays_us": 2335,
-    "cancellations_today": 481,
-    "cancellations_us": 69,
+    "delays_us": 2500,
+    "cancellations_today": 491,
+    "cancellations_us": 70,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
