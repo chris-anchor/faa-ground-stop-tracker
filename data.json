@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 05:56 UTC",
+  "generatedAt": "2026-11-29 06:18 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,9 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-29T02:06:45Z",
+    "updated": "2026-11-29T06:09:43Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "LGA",
+        "reason": "except HEL 30MIN \rPPR 718-533-3700",
+        "start": "2026-11-29T06:04:00Z",
+        "reopen": "2026-11-29T11:00:00Z"
+      }
+    ],
     "groundDelays": [
       {
         "airport": "LAS",
@@ -36,14 +43,14 @@
         "max": 86
       }
     ],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-11-29T05:56:46Z",
-    "delays_today": 2926,
-    "delays_us": 170,
-    "cancellations_today": 227,
-    "cancellations_us": 19,
+    "updated": "2026-11-29T06:18:27Z",
+    "delays_today": 3102,
+    "delays_us": 179,
+    "cancellations_today": 235,
+    "cancellations_us": 23,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
