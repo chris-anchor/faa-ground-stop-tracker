@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 08:28 UTC",
+  "generatedAt": "2026-11-29 08:37 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -35,21 +35,14 @@
         "reopen": "2026-11-29T11:00:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "LAS",
-        "reason": "other",
-        "average": 38.0,
-        "max": 86
-      }
-    ],
+    "groundDelays": [],
     "itemCount": 5
   },
   "flightaware": {
-    "updated": "2026-11-29T08:28:00Z",
+    "updated": "2026-11-29T08:37:07Z",
     "delays_today": 4572,
     "delays_us": 255,
-    "cancellations_today": 272,
+    "cancellations_today": 277,
     "cancellations_us": 32,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
