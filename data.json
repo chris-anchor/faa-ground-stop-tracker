@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 02:02 UTC",
+  "generatedAt": "2026-11-29 02:20 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,10 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-29T00:44:58Z",
+    "updated": "2026-11-29T02:06:45Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
+      {
+        "airport": "LAS",
+        "reason": "other",
+        "average": 38.0,
+        "max": 86
+      },
       {
         "airport": "SFO",
         "reason": "other",
@@ -39,11 +45,11 @@
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-11-29T02:02:28Z",
-    "delays_today": 18508,
+    "updated": "2026-11-29T02:20:27Z",
+    "delays_today": 18643,
     "delays_us": 4387,
-    "cancellations_today": 602,
-    "cancellations_us": 100,
+    "cancellations_today": 606,
+    "cancellations_us": 103,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
