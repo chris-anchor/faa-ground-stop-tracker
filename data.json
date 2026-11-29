@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 10:52 UTC",
+  "generatedAt": "2026-11-29 10:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,24 +25,17 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-29T06:09:43Z",
+    "updated": "2026-11-26T12:52:22Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "LGA",
-        "reason": "except HEL 30MIN \rPPR 718-533-3700",
-        "start": "2026-11-29T06:04:00Z",
-        "reopen": "2026-11-29T11:00:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 5
+    "itemCount": 4
   },
   "flightaware": {
-    "updated": "2026-11-29T10:52:29Z",
+    "updated": "2026-11-29T10:59:57Z",
     "delays_today": 6516,
     "delays_us": 409,
-    "cancellations_today": 352,
+    "cancellations_today": 353,
     "cancellations_us": 42,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
