@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 19:59 UTC",
+  "generatedAt": "2026-11-29 20:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -28,12 +28,6 @@
     "updated": "2026-11-29T19:50:00Z",
     "groundStops": [
       {
-        "airport": "DJT",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-11-29T20:15:00Z"
-      },
-      {
         "airport": "SFO",
         "reason": "Ground stop",
         "scope": "ALL",
@@ -49,14 +43,14 @@
         "max": 213
       }
     ],
-    "itemCount": 16
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-11-29T19:51:27Z",
-    "delays_today": 15738,
-    "delays_us": 3417,
-    "cancellations_today": 524,
-    "cancellations_us": 74,
+    "updated": "2026-11-29T20:13:04Z",
+    "delays_today": 16137,
+    "delays_us": 3624,
+    "cancellations_today": 534,
+    "cancellations_us": 75,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
