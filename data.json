@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30 19:23 UTC",
+  "generatedAt": "2026-11-30 19:31 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,20 +26,7 @@
   },
   "nas": {
     "updated": "2026-11-30T19:13:52Z",
-    "groundStops": [
-      {
-        "airport": "IAD",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-11-30T20:15:00Z"
-      },
-      {
-        "airport": "TEB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-11-30T20:00:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -55,13 +42,13 @@
         "max": 228
       }
     ],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-11-30T19:14:55Z",
-    "delays_today": 15012,
-    "delays_us": 2598,
-    "cancellations_today": 697,
+    "updated": "2026-11-30T19:31:36Z",
+    "delays_today": 15354,
+    "delays_us": 2764,
+    "cancellations_today": 701,
     "cancellations_us": 110,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
