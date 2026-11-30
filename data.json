@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30 00:56 UTC",
+  "generatedAt": "2026-11-30 01:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -34,20 +34,14 @@
         "reason": "airport volume",
         "average": 71.0,
         "max": 153
-      },
-      {
-        "airport": "HPN",
-        "reason": "airport volume",
-        "average": 152.0,
-        "max": 279
       }
     ],
-    "itemCount": 14
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-11-30T00:56:42Z",
-    "delays_today": 20274,
-    "delays_us": 5998,
+    "updated": "2026-11-30T01:13:05Z",
+    "delays_today": 20443,
+    "delays_us": 6102,
     "cancellations_today": 643,
     "cancellations_us": 128,
     "source_url": "https://www.flightaware.com/live/cancelled/"
