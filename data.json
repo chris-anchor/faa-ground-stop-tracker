@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 20:20 UTC",
+  "generatedAt": "2026-12-01 20:34 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T20:13:53Z",
+    "updated": "2026-12-01T20:25:00Z",
     "groundStops": [
       {
         "airport": "RSW",
@@ -52,11 +52,11 @@
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-01T20:01:06Z",
-    "delays_today": 13025,
-    "delays_us": 2709,
-    "cancellations_today": 864,
-    "cancellations_us": 196,
+    "updated": "2026-12-01T20:34:58Z",
+    "delays_today": 13297,
+    "delays_us": 2824,
+    "cancellations_today": 884,
+    "cancellations_us": 201,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
