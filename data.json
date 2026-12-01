@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 14:42 UTC",
+  "generatedAt": "2026-12-01 14:51 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,10 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T14:09:22Z",
+    "updated": "2026-12-01T14:47:34Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
+      {
+        "airport": "LAS",
+        "reason": "low ceilings",
+        "average": 49.0,
+        "max": 87
+      },
       {
         "airport": "SAN",
         "reason": "wind",
@@ -45,10 +51,10 @@
     "itemCount": 5
   },
   "flightaware": {
-    "updated": "2026-12-01T14:42:09Z",
+    "updated": "2026-12-01T14:51:05Z",
     "delays_today": 9194,
     "delays_us": 1105,
-    "cancellations_today": 647,
+    "cancellations_today": 652,
     "cancellations_us": 117,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
