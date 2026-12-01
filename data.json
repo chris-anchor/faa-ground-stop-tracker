@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 05:57 UTC",
+  "generatedAt": "2026-12-01 06:30 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -27,7 +27,14 @@
   "nas": {
     "updated": "2026-12-01T04:10:59Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "PNS",
+        "reason": "except HEL OPS",
+        "start": "2026-12-01T06:00:00Z",
+        "reopen": "2026-12-01T11:00:00Z"
+      }
+    ],
     "groundDelays": [
       {
         "airport": "SAN",
@@ -42,14 +49,14 @@
         "max": 228
       }
     ],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-01T05:57:47Z",
-    "delays_today": 2973,
-    "delays_us": 146,
-    "cancellations_today": 423,
-    "cancellations_us": 62,
+    "updated": "2026-12-01T06:30:29Z",
+    "delays_today": 3288,
+    "delays_us": 157,
+    "cancellations_today": 425,
+    "cancellations_us": 64,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
