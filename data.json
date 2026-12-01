@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01 22:00 UTC",
+  "generatedAt": "2026-12-01 22:18 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-01T21:57:00Z",
-    "groundStops": [
-      {
-        "airport": "LAS",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-01T22:15:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -58,7 +51,7 @@
     "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-01T22:00:39Z",
+    "updated": "2026-12-01T22:18:40Z",
     "delays_today": 14474,
     "delays_us": 3439,
     "cancellations_today": 917,
