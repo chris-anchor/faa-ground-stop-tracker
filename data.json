@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01 23:37 UTC",
+  "generatedAt": "2026-12-01 23:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,22 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T23:14:00Z",
-    "groundStops": [
-      {
-        "airport": "LAS",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-01T23:45:00Z"
-      }
-    ],
+    "updated": "2026-12-01T23:43:59Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
         "airport": "LAS",
         "reason": "low ceilings",
-        "average": 87.0,
-        "max": 167
+        "average": 192.0,
+        "max": 391
       },
       {
         "airport": "PHX",
@@ -58,10 +51,10 @@
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-01T23:37:26Z",
-    "delays_today": 15194,
-    "delays_us": 3798,
-    "cancellations_today": 968,
+    "updated": "2026-12-01T23:45:15Z",
+    "delays_today": 15404,
+    "delays_us": 3917,
+    "cancellations_today": 967,
     "cancellations_us": 257,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
