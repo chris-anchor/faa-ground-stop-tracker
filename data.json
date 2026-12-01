@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 08:57 UTC",
+  "generatedAt": "2026-12-01 09:20 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-26T12:52:22Z",
+    "updated": "2026-12-01T05:48:12Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -33,10 +33,16 @@
         "reason": "except HEL OPS",
         "start": "2026-12-01T06:00:00Z",
         "reopen": "2026-12-01T11:00:00Z"
+      },
+      {
+        "airport": "PVD",
+        "reason": "except HEL",
+        "start": "2026-12-01T09:00:00Z",
+        "reopen": "2026-12-01T10:00:00Z"
       }
     ],
     "groundDelays": [],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
     "updated": "2026-12-01T08:57:39Z",
