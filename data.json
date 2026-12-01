@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 09:58 UTC",
+  "generatedAt": "2026-12-01 10:18 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T05:48:12Z",
+    "updated": "2026-11-26T12:52:22Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -33,22 +33,16 @@
         "reason": "except HEL OPS",
         "start": "2026-12-01T06:00:00Z",
         "reopen": "2026-12-01T11:00:00Z"
-      },
-      {
-        "airport": "PVD",
-        "reason": "except HEL",
-        "start": "2026-12-01T09:00:00Z",
-        "reopen": "2026-12-01T10:00:00Z"
       }
     ],
     "groundDelays": [],
-    "itemCount": 6
+    "itemCount": 5
   },
   "flightaware": {
-    "updated": "2026-12-01T09:58:10Z",
-    "delays_today": 5399,
-    "delays_us": 332,
-    "cancellations_today": 481,
+    "updated": "2026-12-01T10:18:22Z",
+    "delays_today": 5594,
+    "delays_us": 351,
+    "cancellations_today": 485,
     "cancellations_us": 77,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
