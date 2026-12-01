@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01 21:52 UTC",
+  "generatedAt": "2026-12-01 22:00 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,10 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T21:45:00Z",
+    "updated": "2026-12-01T21:57:00Z",
     "groundStops": [
       {
         "airport": "LAS",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-01T22:15:00Z"
-      },
-      {
-        "airport": "RSW",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-01T22:15:00Z"
@@ -61,12 +55,12 @@
         "max": 101
       }
     ],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-01T21:52:54Z",
-    "delays_today": 14246,
-    "delays_us": 3314,
+    "updated": "2026-12-01T22:00:39Z",
+    "delays_today": 14474,
+    "delays_us": 3439,
     "cancellations_today": 917,
     "cancellations_us": 215,
     "source_url": "https://www.flightaware.com/live/cancelled/"
