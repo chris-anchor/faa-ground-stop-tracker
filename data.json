@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02 22:05 UTC",
+  "generatedAt": "2026-12-02 22:20 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-02T21:10:00Z",
+    "updated": "2026-12-02T22:08:58Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
         "airport": "PHX",
-        "reason": "low ceilings",
+        "reason": "LOW",
         "average": 43.0,
         "max": 587
       }
@@ -39,10 +39,10 @@
     "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-02T22:05:26Z",
-    "delays_today": 14229,
-    "delays_us": 2390,
-    "cancellations_today": 762,
+    "updated": "2026-12-02T22:20:38Z",
+    "delays_today": 14384,
+    "delays_us": 2443,
+    "cancellations_today": 766,
     "cancellations_us": 88,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
