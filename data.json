@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02 05:58 UTC",
+  "generatedAt": "2026-12-02 06:29 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,9 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T23:43:59Z",
+    "updated": "2026-12-02T05:25:36Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "PNS",
+        "reason": "except HEL OPS",
+        "start": "2026-12-02T06:00:00Z",
+        "reopen": "2026-12-02T11:00:00Z"
+      }
+    ],
     "groundDelays": [
       {
         "airport": "LAS",
@@ -36,13 +43,13 @@
         "max": 391
       }
     ],
-    "itemCount": 4
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-02T05:58:08Z",
-    "delays_today": 2709,
-    "delays_us": 84,
-    "cancellations_today": 400,
+    "updated": "2026-12-02T06:29:49Z",
+    "delays_today": 3043,
+    "delays_us": 96,
+    "cancellations_today": 403,
     "cancellations_us": 31,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
