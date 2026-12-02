@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02 18:22 UTC",
+  "generatedAt": "2026-12-02 18:41 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-02T18:10:51Z",
+    "updated": "2026-12-02T18:26:00Z",
     "groundStops": [
       {
         "airport": "SDL",
@@ -52,11 +52,11 @@
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-02T18:22:35Z",
-    "delays_today": 11704,
-    "delays_us": 1578,
-    "cancellations_today": 680,
-    "cancellations_us": 64,
+    "updated": "2026-12-02T18:41:39Z",
+    "delays_today": 11902,
+    "delays_us": 1619,
+    "cancellations_today": 688,
+    "cancellations_us": 67,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
