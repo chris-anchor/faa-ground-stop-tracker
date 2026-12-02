@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02 10:53 UTC",
+  "generatedAt": "2026-12-02 11:01 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -27,21 +27,14 @@
   "nas": {
     "updated": "2026-12-02T05:25:36Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "PNS",
-        "reason": "except HEL OPS",
-        "start": "2026-12-02T06:00:00Z",
-        "reopen": "2026-12-02T11:00:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 6
+    "itemCount": 5
   },
   "flightaware": {
-    "updated": "2026-12-02T10:53:15Z",
-    "delays_today": 5931,
-    "delays_us": 207,
+    "updated": "2026-12-02T11:01:02Z",
+    "delays_today": 6148,
+    "delays_us": 218,
     "cancellations_today": 479,
     "cancellations_us": 40,
     "source_url": "https://www.flightaware.com/live/cancelled/"
