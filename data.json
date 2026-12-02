@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02 18:41 UTC",
+  "generatedAt": "2026-12-02 18:56 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-02T18:26:00Z",
-    "groundStops": [
-      {
-        "airport": "SDL",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-02T19:15:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -49,14 +42,14 @@
         "max": 75
       }
     ],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-02T18:41:39Z",
+    "updated": "2026-12-02T18:56:01Z",
     "delays_today": 11902,
     "delays_us": 1619,
-    "cancellations_today": 688,
-    "cancellations_us": 67,
+    "cancellations_today": 695,
+    "cancellations_us": 69,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
