@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02 05:00 UTC",
+  "generatedAt": "2026-12-02 05:20 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -34,27 +34,15 @@
         "reason": "low ceilings",
         "average": 192.0,
         "max": 391
-      },
-      {
-        "airport": "PHX",
-        "reason": "low visibility",
-        "average": 65.0,
-        "max": 103
-      },
-      {
-        "airport": "SAN",
-        "reason": "wind",
-        "average": 51.0,
-        "max": 101
       }
     ],
-    "itemCount": 5
+    "itemCount": 4
   },
   "flightaware": {
-    "updated": "2026-12-02T05:00:29Z",
+    "updated": "2026-12-02T05:20:01Z",
     "delays_today": 2449,
-    "delays_us": 77,
-    "cancellations_today": 392,
+    "delays_us": 80,
+    "cancellations_today": 395,
     "cancellations_us": 29,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
