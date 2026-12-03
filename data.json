@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 16:30 UTC",
+  "generatedAt": "2026-12-03 16:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -32,12 +32,6 @@
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-03T16:45:00Z"
-      },
-      {
-        "airport": "DFW",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-03T17:00:00Z"
       }
     ],
     "airportClosures": [
@@ -62,13 +56,13 @@
         "max": 176
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-03T16:12:38Z",
-    "delays_today": 12869,
-    "delays_us": 1325,
-    "cancellations_today": 527,
+    "updated": "2026-12-03T16:45:04Z",
+    "delays_today": 13678,
+    "delays_us": 1631,
+    "cancellations_today": 547,
     "cancellations_us": 48,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
