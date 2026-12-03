@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 16:12 UTC",
+  "generatedAt": "2026-12-03 16:30 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-03T16:01:00Z",
+    "updated": "2026-12-03T16:22:00Z",
     "groundStops": [
       {
         "airport": "DEN",
@@ -62,7 +62,7 @@
         "max": 176
       }
     ],
-    "itemCount": 10
+    "itemCount": 11
   },
   "flightaware": {
     "updated": "2026-12-03T16:12:38Z",
