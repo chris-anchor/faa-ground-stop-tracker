@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 17:46 UTC",
+  "generatedAt": "2026-12-03 17:55 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-03T17:37:00Z",
+    "updated": "2026-12-03T17:29:00Z",
     "groundStops": [
       {
         "airport": "HOU",
@@ -62,13 +62,13 @@
         "max": 176
       }
     ],
-    "itemCount": 13
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-03T17:34:35Z",
-    "delays_today": 14416,
-    "delays_us": 1970,
-    "cancellations_today": 569,
+    "updated": "2026-12-03T17:55:01Z",
+    "delays_today": 14847,
+    "delays_us": 2139,
+    "cancellations_today": 573,
     "cancellations_us": 51,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
