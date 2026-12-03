@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03 13:20 UTC",
+  "generatedAt": "2026-12-03 13:35 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-03T12:55:37Z",
-    "groundStops": [
-      {
-        "airport": "DFW",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-03T14:00:00Z"
-      }
-    ],
+    "updated": "2026-12-03T13:33:17Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -42,14 +35,21 @@
         "reopen": "2026-12-05T14:15:00Z"
       }
     ],
-    "groundDelays": [],
+    "groundDelays": [
+      {
+        "airport": "SFO",
+        "reason": "low ceilings",
+        "average": 51.0,
+        "max": 176
+      }
+    ],
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-03T13:00:40Z",
-    "delays_today": 9729,
-    "delays_us": 488,
-    "cancellations_today": 460,
+    "updated": "2026-12-03T13:35:28Z",
+    "delays_today": 10081,
+    "delays_us": 523,
+    "cancellations_today": 468,
     "cancellations_us": 40,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
