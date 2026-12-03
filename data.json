@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03 15:32 UTC",
+  "generatedAt": "2026-12-03 15:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-03T15:22:00Z",
-    "groundStops": [
-      {
-        "airport": "DEN",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-03T15:45:00Z"
-      }
-    ],
+    "updated": "2026-12-03T15:35:00Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -56,13 +49,13 @@
         "max": 176
       }
     ],
-    "itemCount": 8
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-03T15:32:31Z",
-    "delays_today": 12157,
-    "delays_us": 1069,
-    "cancellations_today": 513,
+    "updated": "2026-12-03T15:45:30Z",
+    "delays_today": 12506,
+    "delays_us": 1195,
+    "cancellations_today": 518,
     "cancellations_us": 47,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
