@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04 14:20 UTC",
+  "generatedAt": "2026-12-04 14:29 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-01T17:13:57Z",
-    "groundStops": [],
+    "updated": "2026-12-04T14:22:07Z",
+    "groundStops": [
+      {
+        "airport": "MCO",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-04T15:15:00Z"
+      }
+    ],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -36,14 +43,14 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-04T14:10:12Z",
-    "delays_today": 12585,
-    "delays_us": 639,
-    "cancellations_today": 564,
-    "cancellations_us": 68,
+    "updated": "2026-12-04T14:29:10Z",
+    "delays_today": 12936,
+    "delays_us": 720,
+    "cancellations_today": 572,
+    "cancellations_us": 69,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
