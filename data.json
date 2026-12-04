@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 10:34 UTC",
+  "generatedAt": "2026-12-04 10:42 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -35,12 +35,6 @@
         "reopen": "2026-12-04T11:00:00Z"
       },
       {
-        "airport": "PNS",
-        "reason": "except HEL OPS",
-        "start": "2026-12-04T06:00:00Z",
-        "reopen": "2026-12-04T11:00:00Z"
-      },
-      {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
         "start": "2026-12-03T07:30:00Z",
@@ -48,13 +42,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-04T10:34:16Z",
-    "delays_today": 8574,
-    "delays_us": 310,
-    "cancellations_today": 453,
+    "updated": "2026-12-04T10:42:24Z",
+    "delays_today": 8950,
+    "delays_us": 320,
+    "cancellations_today": 454,
     "cancellations_us": 58,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
