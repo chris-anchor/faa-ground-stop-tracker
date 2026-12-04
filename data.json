@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04 15:57 UTC",
+  "generatedAt": "2026-12-04 16:15 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-04T15:40:00Z",
-    "groundStops": [],
+    "updated": "2026-12-04T16:14:06Z",
+    "groundStops": [
+      {
+        "airport": "ATL",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-04T17:30:00Z"
+      }
+    ],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -36,14 +43,14 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 6
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-04T15:49:47Z",
-    "delays_today": 14511,
-    "delays_us": 1044,
-    "cancellations_today": 629,
-    "cancellations_us": 74,
+    "updated": "2026-12-04T16:15:06Z",
+    "delays_today": 14845,
+    "delays_us": 1130,
+    "cancellations_today": 650,
+    "cancellations_us": 76,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
