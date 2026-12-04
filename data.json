@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04 22:46 UTC",
+  "generatedAt": "2026-12-04 22:54 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,22 +25,9 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-04T22:32:27Z",
-    "groundStops": [
-      {
-        "airport": "MKE",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-04T23:00:00Z"
-      }
-    ],
+    "updated": "2026-12-01T17:13:57Z",
+    "groundStops": [],
     "airportClosures": [
-      {
-        "airport": "MKE",
-        "reason": "Airport closure",
-        "start": "2026-12-04T22:19:00Z",
-        "reopen": "2026-12-04T23:17:00Z"
-      },
       {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
@@ -49,13 +36,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 6
+    "itemCount": 5
   },
   "flightaware": {
-    "updated": "2026-12-04T22:46:18Z",
+    "updated": "2026-12-04T22:54:01Z",
     "delays_today": 21887,
     "delays_us": 3878,
-    "cancellations_today": 800,
+    "cancellations_today": 801,
     "cancellations_us": 98,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
