@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 18:38 UTC",
+  "generatedAt": "2026-12-04 18:46 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-04T18:19:04Z",
+    "updated": "2026-12-04T18:42:04Z",
     "groundStops": [
       {
         "airport": "ATL",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-04T18:45:00Z"
+        "end": "2026-12-04T19:30:00Z"
       }
     ],
     "airportClosures": [
@@ -43,7 +43,7 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
     "updated": "2026-12-04T18:38:27Z",
