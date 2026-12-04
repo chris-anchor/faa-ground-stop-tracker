@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 01:55 UTC",
+  "generatedAt": "2026-12-04 02:14 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -41,21 +41,15 @@
         "reason": "other",
         "average": 57.0,
         "max": 108
-      },
-      {
-        "airport": "SAN",
-        "reason": "airport volume",
-        "average": 45.0,
-        "max": 87
       }
     ],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-04T01:55:57Z",
-    "delays_today": 20966,
-    "delays_us": 4890,
-    "cancellations_today": 753,
+    "updated": "2026-12-04T02:14:21Z",
+    "delays_today": 21091,
+    "delays_us": 4945,
+    "cancellations_today": 754,
     "cancellations_us": 100,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
