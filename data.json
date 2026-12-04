@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 10:57 UTC",
+  "generatedAt": "2026-12-04 11:12 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,15 +25,9 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-04T06:19:14Z",
+    "updated": "2026-12-04T06:10:14Z",
     "groundStops": [],
     "airportClosures": [
-      {
-        "airport": "LGA",
-        "reason": "except HEL 30MIN \rPPR 718-533-3700",
-        "start": "2026-12-04T06:14:00Z",
-        "reopen": "2026-12-04T11:00:00Z"
-      },
       {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
@@ -42,14 +36,14 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-04T10:42:24Z",
-    "delays_today": 8950,
-    "delays_us": 320,
-    "cancellations_today": 454,
-    "cancellations_us": 58,
+    "updated": "2026-12-04T11:12:09Z",
+    "delays_today": 9309,
+    "delays_us": 327,
+    "cancellations_today": 459,
+    "cancellations_us": 60,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
