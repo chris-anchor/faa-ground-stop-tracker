@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 21:08 UTC",
+  "generatedAt": "2026-12-04 21:16 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -35,21 +35,14 @@
         "reopen": "2026-12-05T14:15:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "ATL",
-        "reason": "other",
-        "average": 38.0,
-        "max": 90
-      }
-    ],
-    "itemCount": 9
+    "groundDelays": [],
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-04T20:55:58Z",
-    "delays_today": 20366,
-    "delays_us": 3303,
-    "cancellations_today": 770,
+    "updated": "2026-12-04T21:16:23Z",
+    "delays_today": 20670,
+    "delays_us": 3401,
+    "cancellations_today": 771,
     "cancellations_us": 89,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
