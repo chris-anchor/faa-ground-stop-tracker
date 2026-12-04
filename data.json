@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 12:52 UTC",
+  "generatedAt": "2026-12-04 12:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-04T12:35:34Z",
+    "updated": "2026-12-04T12:54:12Z",
     "groundStops": [
       {
         "airport": "ATL",
@@ -46,7 +46,7 @@
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-04T12:52:02Z",
+    "updated": "2026-12-04T12:59:21Z",
     "delays_today": 11118,
     "delays_us": 440,
     "cancellations_today": 529,
