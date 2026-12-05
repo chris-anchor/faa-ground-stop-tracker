@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05 00:58 UTC",
+  "generatedAt": "2026-12-05 01:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-05T00:23:36Z",
-    "groundStops": [
-      {
-        "airport": "PHX",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-05T01:15:00Z"
-      }
-    ],
+    "updated": "2026-12-05T01:11:47Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -42,14 +35,21 @@
         "reopen": "2026-12-05T14:15:00Z"
       }
     ],
-    "groundDelays": [],
+    "groundDelays": [
+      {
+        "airport": "PHX",
+        "reason": "thunderstorms",
+        "average": 66.0,
+        "max": 160
+      }
+    ],
     "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-05T00:58:39Z",
-    "delays_today": 23144,
-    "delays_us": 4497,
-    "cancellations_today": 826,
+    "updated": "2026-12-05T01:13:38Z",
+    "delays_today": 23290,
+    "delays_us": 4571,
+    "cancellations_today": 828,
     "cancellations_us": 110,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
