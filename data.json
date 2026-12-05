@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05 15:21 UTC",
+  "generatedAt": "2026-12-05 15:29 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,14 +25,21 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-05T14:08:00Z",
-    "groundStops": [],
+    "updated": "2026-12-05T15:24:48Z",
+    "groundStops": [
+      {
+        "airport": "DEN",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-05T16:30:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [],
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-05T15:21:16Z",
+    "updated": "2026-12-05T15:29:21Z",
     "delays_today": 10377,
     "delays_us": 954,
     "cancellations_today": 467,
