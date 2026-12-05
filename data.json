@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 13:03 UTC",
+  "generatedAt": "2026-12-05 13:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -36,13 +36,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-05T13:03:59Z",
+    "updated": "2026-12-05T13:13:50Z",
     "delays_today": 8495,
     "delays_us": 526,
-    "cancellations_today": 401,
+    "cancellations_today": 402,
     "cancellations_us": 62,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
