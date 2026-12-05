@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05 14:12 UTC",
+  "generatedAt": "2026-12-05 14:21 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,32 +25,18 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-05T14:08:00Z",
-    "groundStops": [
-      {
-        "airport": "DEN",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-05T14:30:00Z"
-      }
-    ],
-    "airportClosures": [
-      {
-        "airport": "SNA",
-        "reason": "DLY 0730-1415",
-        "start": "2026-12-03T07:30:00Z",
-        "reopen": "2026-12-05T14:15:00Z"
-      }
-    ],
+    "updated": "2026-12-05T14:12:00Z",
+    "groundStops": [],
+    "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-05T13:52:55Z",
-    "delays_today": 8985,
-    "delays_us": 616,
-    "cancellations_today": 414,
-    "cancellations_us": 62,
+    "updated": "2026-12-05T14:21:33Z",
+    "delays_today": 9544,
+    "delays_us": 730,
+    "cancellations_today": 433,
+    "cancellations_us": 66,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
