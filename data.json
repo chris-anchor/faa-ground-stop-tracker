@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06 21:51 UTC",
+  "generatedAt": "2026-12-06 21:58 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-06T21:43:51Z",
+    "updated": "2026-12-06T21:55:20Z",
     "groundStops": [
       {
         "airport": "ATL",
@@ -52,11 +52,11 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-06T21:51:35Z",
+    "updated": "2026-12-06T21:58:59Z",
     "delays_today": 20300,
     "delays_us": 5272,
-    "cancellations_today": 879,
-    "cancellations_us": 172,
+    "cancellations_today": 885,
+    "cancellations_us": 178,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
