@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06 21:27 UTC",
+  "generatedAt": "2026-12-06 21:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-06T21:25:55Z",
-    "groundStops": [
-      {
-        "airport": "TEB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-06T22:30:00Z"
-      }
-    ],
+    "updated": "2026-12-06T21:19:00Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -52,11 +45,11 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-06T21:27:40Z",
+    "updated": "2026-12-06T21:36:29Z",
     "delays_today": 19997,
     "delays_us": 5126,
-    "cancellations_today": 866,
-    "cancellations_us": 162,
+    "cancellations_today": 870,
+    "cancellations_us": 164,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
