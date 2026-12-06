@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06 17:52 UTC",
+  "generatedAt": "2026-12-06 17:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-06T17:45:00Z",
+    "updated": "2026-12-06T17:52:00Z",
     "groundStops": [
       {
         "airport": "ORD",
@@ -49,14 +49,14 @@
         "max": 50
       }
     ],
-    "itemCount": 13
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-06T17:52:01Z",
+    "updated": "2026-12-06T17:59:12Z",
     "delays_today": 15837,
     "delays_us": 3193,
-    "cancellations_today": 721,
-    "cancellations_us": 117,
+    "cancellations_today": 731,
+    "cancellations_us": 124,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
