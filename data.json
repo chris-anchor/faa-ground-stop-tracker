@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06 13:44 UTC",
+  "generatedAt": "2026-12-06 13:52 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-06T13:15:00Z",
-    "groundStops": [
-      {
-        "airport": "MCO",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-06T14:15:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SAN",
@@ -46,11 +39,11 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-06T13:44:43Z",
+    "updated": "2026-12-06T13:52:11Z",
     "delays_today": 10868,
     "delays_us": 988,
-    "cancellations_today": 534,
-    "cancellations_us": 49,
+    "cancellations_today": 541,
+    "cancellations_us": 52,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
