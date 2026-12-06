@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06 18:14 UTC",
+  "generatedAt": "2026-12-06 18:25 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-06T18:07:00Z",
-    "groundStops": [
-      {
-        "airport": "ORD",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-06T18:30:00Z"
-      }
-    ],
+    "updated": "2026-12-06T18:22:00Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -49,13 +42,13 @@
         "max": 50
       }
     ],
-    "itemCount": 13
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-06T18:14:41Z",
-    "delays_today": 16251,
-    "delays_us": 3409,
-    "cancellations_today": 746,
+    "updated": "2026-12-06T18:25:07Z",
+    "delays_today": 16610,
+    "delays_us": 3578,
+    "cancellations_today": 760,
     "cancellations_us": 129,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
