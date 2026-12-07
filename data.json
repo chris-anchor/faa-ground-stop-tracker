@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 04:47 UTC",
+  "generatedAt": "2026-12-07 04:55 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,10 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T01:01:11Z",
+    "updated": "2026-12-07T00:00:37Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
-      {
-        "airport": "ATL",
-        "reason": "thunderstorms",
-        "average": 84.0,
-        "max": 712
-      },
       {
         "airport": "SFO",
         "reason": "other",
