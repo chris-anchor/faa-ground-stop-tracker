@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 20:08 UTC",
+  "generatedAt": "2026-12-07 20:16 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T19:59:28Z",
+    "updated": "2026-12-07T20:09:59Z",
     "groundStops": [
       {
         "airport": "IAD",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-07T20:15:00Z"
+        "end": "2026-12-07T20:45:00Z"
       }
     ],
     "airportClosures": [],
@@ -64,11 +64,11 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-07T20:08:32Z",
+    "updated": "2026-12-07T20:16:43Z",
     "delays_today": 18639,
     "delays_us": 3389,
-    "cancellations_today": 898,
-    "cancellations_us": 290,
+    "cancellations_today": 900,
+    "cancellations_us": 291,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
