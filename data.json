@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 16:06 UTC",
+  "generatedAt": "2026-12-07 16:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T15:55:00Z",
+    "updated": "2026-12-07T16:07:39Z",
     "groundStops": [
       {
-        "airport": "IAD",
+        "airport": "TEB",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-07T16:15:00Z"
+        "end": "2026-12-07T17:15:00Z"
       }
     ],
     "airportClosures": [],
@@ -46,11 +46,11 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-07T16:06:20Z",
+    "updated": "2026-12-07T16:17:53Z",
     "delays_today": 14445,
     "delays_us": 1648,
-    "cancellations_today": 715,
-    "cancellations_us": 231,
+    "cancellations_today": 733,
+    "cancellations_us": 236,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
