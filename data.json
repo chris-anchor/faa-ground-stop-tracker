@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 00:54 UTC",
+  "generatedAt": "2026-12-07 01:04 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,14 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T00:42:49Z",
+    "updated": "2026-12-07T01:01:11Z",
     "groundStops": [
-      {
-        "airport": "ATL",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-07T01:15:00Z"
-      },
       {
         "airport": "YYZ",
         "reason": "Ground stop",
@@ -42,6 +36,12 @@
     ],
     "airportClosures": [],
     "groundDelays": [
+      {
+        "airport": "ATL",
+        "reason": "thunderstorms",
+        "average": 84.0,
+        "max": 712
+      },
       {
         "airport": "SFO",
         "reason": "other",
@@ -58,11 +58,11 @@
     "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-07T00:54:22Z",
-    "delays_today": 23023,
-    "delays_us": 6842,
-    "cancellations_today": 971,
-    "cancellations_us": 246,
+    "updated": "2026-12-07T01:04:54Z",
+    "delays_today": 23222,
+    "delays_us": 6956,
+    "cancellations_today": 984,
+    "cancellations_us": 258,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
