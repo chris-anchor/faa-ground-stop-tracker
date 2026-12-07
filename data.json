@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07 22:21 UTC",
+  "generatedAt": "2026-12-07 22:29 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T21:56:00Z",
-    "groundStops": [],
+    "updated": "2026-12-07T22:29:05Z",
+    "groundStops": [
+      {
+        "airport": "LGA",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-07T23:30:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -51,11 +58,11 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-07T22:21:49Z",
+    "updated": "2026-12-07T22:29:37Z",
     "delays_today": 20697,
     "delays_us": 4452,
-    "cancellations_today": 979,
-    "cancellations_us": 345,
+    "cancellations_today": 983,
+    "cancellations_us": 348,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
