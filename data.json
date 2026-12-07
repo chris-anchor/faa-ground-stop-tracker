@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 20:41 UTC",
+  "generatedAt": "2026-12-07 20:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,9 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T20:26:44Z",
+    "updated": "2026-12-07T20:19:00Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "PHF",
-        "reason": "Airport closure",
-        "start": "2026-12-07T20:16:00Z",
-        "reopen": "2026-12-08T01:00:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [
       {
         "airport": "BOS",
@@ -61,14 +54,14 @@
         "max": 369
       }
     ],
-    "itemCount": 9
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-07T20:41:21Z",
+    "updated": "2026-12-07T20:49:17Z",
     "delays_today": 19352,
     "delays_us": 3786,
-    "cancellations_today": 913,
-    "cancellations_us": 299,
+    "cancellations_today": 918,
+    "cancellations_us": 300,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
