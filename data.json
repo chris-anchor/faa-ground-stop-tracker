@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 19:06 UTC",
+  "generatedAt": "2026-12-07 19:39 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,19 +25,25 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T18:56:40Z",
+    "updated": "2026-12-07T19:22:02Z",
     "groundStops": [
       {
         "airport": "BOS",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-07T19:15:00Z"
+        "end": "2026-12-07T20:15:00Z"
       },
       {
         "airport": "IAD",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-07T20:15:00Z"
+      },
+      {
+        "airport": "LGA",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-07T20:30:00Z"
       }
     ],
     "airportClosures": [],
@@ -61,14 +67,14 @@
         "max": 141
       }
     ],
-    "itemCount": 10
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-07T19:06:13Z",
-    "delays_today": 17613,
-    "delays_us": 2929,
-    "cancellations_today": 851,
-    "cancellations_us": 266,
+    "updated": "2026-12-07T19:39:03Z",
+    "delays_today": 18016,
+    "delays_us": 3132,
+    "cancellations_today": 875,
+    "cancellations_us": 272,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
