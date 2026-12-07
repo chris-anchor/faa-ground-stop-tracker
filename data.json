@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 19:39 UTC",
+  "generatedAt": "2026-12-07 19:48 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T19:22:02Z",
+    "updated": "2026-12-07T19:46:00Z",
     "groundStops": [
       {
         "airport": "BOS",
@@ -70,11 +70,11 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-07T19:39:03Z",
-    "delays_today": 18016,
-    "delays_us": 3132,
-    "cancellations_today": 875,
-    "cancellations_us": 272,
+    "updated": "2026-12-07T19:48:30Z",
+    "delays_today": 18304,
+    "delays_us": 3256,
+    "cancellations_today": 879,
+    "cancellations_us": 277,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
