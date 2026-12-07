@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07 20:33 UTC",
+  "generatedAt": "2026-12-07 20:41 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-07T20:26:44Z",
-    "groundStops": [
-      {
-        "airport": "IAD",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-07T20:45:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "PHF",
@@ -71,10 +64,10 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-07T20:33:26Z",
-    "delays_today": 18976,
-    "delays_us": 3595,
-    "cancellations_today": 911,
+    "updated": "2026-12-07T20:41:21Z",
+    "delays_today": 19352,
+    "delays_us": 3786,
+    "cancellations_today": 913,
     "cancellations_us": 299,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
