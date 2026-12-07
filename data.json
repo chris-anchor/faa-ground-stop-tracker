@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 23:22 UTC",
+  "generatedAt": "2026-12-07 23:30 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T23:16:00Z",
+    "updated": "2026-12-07T23:24:05Z",
     "groundStops": [
       {
         "airport": "LGA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-07T23:30:00Z"
+        "end": "2026-12-08T00:00:00Z"
       }
     ],
     "airportClosures": [],
