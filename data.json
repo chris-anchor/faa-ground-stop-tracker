@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 18:55 UTC",
+  "generatedAt": "2026-12-07 19:06 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,19 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T18:43:00Z",
+    "updated": "2026-12-07T18:56:40Z",
     "groundStops": [
       {
         "airport": "BOS",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-07T19:15:00Z"
+      },
+      {
+        "airport": "IAD",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-07T20:15:00Z"
       }
     ],
     "airportClosures": [],
@@ -55,13 +61,13 @@
         "max": 141
       }
     ],
-    "itemCount": 8
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-07T18:55:14Z",
-    "delays_today": 17252,
-    "delays_us": 2776,
-    "cancellations_today": 847,
+    "updated": "2026-12-07T19:06:13Z",
+    "delays_today": 17613,
+    "delays_us": 2929,
+    "cancellations_today": 851,
     "cancellations_us": 266,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
