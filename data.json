@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08 07:25 UTC",
+  "generatedAt": "2026-12-08 07:33 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,11 +25,18 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-26T12:52:22Z",
+    "updated": "2026-12-04T06:11:00Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "SNA",
+        "reason": "DLY 0730-1415",
+        "start": "2026-12-08T07:30:00Z",
+        "reopen": "2026-12-12T14:15:00Z"
+      }
+    ],
     "groundDelays": [],
-    "itemCount": 4
+    "itemCount": 5
   },
   "flightaware": {
     "updated": "2026-12-08T07:25:10Z",
