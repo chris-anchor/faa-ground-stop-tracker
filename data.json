@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07 23:59 UTC",
+  "generatedAt": "2026-12-08 00:32 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T23:58:24Z",
-    "groundStops": [
-      {
-        "airport": "LGA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-08T00:30:00Z"
-      }
-    ],
+    "updated": "2026-12-08T00:07:31Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "PHF",
@@ -50,26 +43,20 @@
         "max": 157
       },
       {
-        "airport": "EWR",
-        "reason": "wind",
-        "average": 38.0,
-        "max": 84
-      },
-      {
         "airport": "LGA",
         "reason": "wind",
-        "average": 131.0,
-        "max": 369
+        "average": 162.0,
+        "max": 702
       }
     ],
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-07T23:59:22Z",
-    "delays_today": 21392,
-    "delays_us": 4732,
-    "cancellations_today": 1020,
-    "cancellations_us": 374,
+    "updated": "2026-12-08T00:32:32Z",
+    "delays_today": 21759,
+    "delays_us": 4907,
+    "cancellations_today": 1033,
+    "cancellations_us": 383,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
