@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08 00:32 UTC",
+  "generatedAt": "2026-12-08 00:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -37,26 +37,20 @@
     ],
     "groundDelays": [
       {
-        "airport": "BOS",
-        "reason": "wind",
-        "average": 67.0,
-        "max": 157
-      },
-      {
         "airport": "LGA",
         "reason": "wind",
         "average": 162.0,
         "max": 702
       }
     ],
-    "itemCount": 8
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-08T00:32:32Z",
-    "delays_today": 21759,
-    "delays_us": 4907,
-    "cancellations_today": 1033,
-    "cancellations_us": 383,
+    "updated": "2026-12-08T00:49:26Z",
+    "delays_today": 21898,
+    "delays_us": 4974,
+    "cancellations_today": 1041,
+    "cancellations_us": 393,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
