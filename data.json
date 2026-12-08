@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08 03:16 UTC",
+  "generatedAt": "2026-12-08 03:28 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,23 +25,23 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-07T23:48:12Z",
+    "updated": "2026-12-08T03:24:59Z",
     "groundStops": [],
     "airportClosures": [
       {
         "airport": "PHF",
         "reason": "Airport closure",
-        "start": "2026-12-07T23:45:00Z",
-        "reopen": "2026-12-08T04:00:00Z"
+        "start": "2026-12-08T03:17:00Z",
+        "reopen": "2026-12-08T04:45:00Z"
       }
     ],
     "groundDelays": [],
     "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-08T03:16:49Z",
-    "delays_today": 22716,
-    "delays_us": 5353,
+    "updated": "2026-12-08T03:28:10Z",
+    "delays_today": 22790,
+    "delays_us": 5377,
     "cancellations_today": 1071,
     "cancellations_us": 411,
     "source_url": "https://www.flightaware.com/live/cancelled/"
