@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 21:59 UTC",
+  "generatedAt": "2026-12-09 22:14 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-09T20:50:25Z",
+    "updated": "2026-12-09T14:55:14Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -35,21 +35,14 @@
         "reopen": "2026-12-12T14:15:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "LAS",
-        "reason": "other",
-        "average": 43.0,
-        "max": 96
-      }
-    ],
+    "groundDelays": [],
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-09T21:59:06Z",
-    "delays_today": 17206,
-    "delays_us": 2100,
-    "cancellations_today": 844,
+    "updated": "2026-12-09T22:14:10Z",
+    "delays_today": 17280,
+    "delays_us": 2095,
+    "cancellations_today": 847,
     "cancellations_us": 100,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
