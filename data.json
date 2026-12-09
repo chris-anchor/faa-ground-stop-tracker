@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09 14:29 UTC",
+  "generatedAt": "2026-12-09 14:41 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-09T14:24:00Z",
-    "groundStops": [
-      {
-        "airport": "ALB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-09T15:30:00Z"
-      }
-    ],
+    "updated": "2026-12-04T06:11:00Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -43,13 +36,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-09T14:29:55Z",
-    "delays_today": 11483,
-    "delays_us": 549,
-    "cancellations_today": 640,
+    "updated": "2026-12-09T14:41:05Z",
+    "delays_today": 11766,
+    "delays_us": 598,
+    "cancellations_today": 647,
     "cancellations_us": 66,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
