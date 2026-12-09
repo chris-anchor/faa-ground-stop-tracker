@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09 21:14 UTC",
+  "generatedAt": "2026-12-09 21:24 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-09T20:57:57Z",
-    "groundStops": [
-      {
-        "airport": "TEB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-09T21:30:00Z"
-      }
-    ],
+    "updated": "2026-12-09T20:50:25Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -50,13 +43,13 @@
         "max": 96
       }
     ],
-    "itemCount": 8
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-09T21:14:03Z",
-    "delays_today": 16795,
-    "delays_us": 1957,
-    "cancellations_today": 837,
+    "updated": "2026-12-09T21:24:55Z",
+    "delays_today": 16996,
+    "delays_us": 2032,
+    "cancellations_today": 838,
     "cancellations_us": 97,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
