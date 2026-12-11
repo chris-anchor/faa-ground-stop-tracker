@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11 16:57 UTC",
+  "generatedAt": "2026-12-11 17:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -29,12 +29,6 @@
     "groundStops": [],
     "airportClosures": [
       {
-        "airport": "GON",
-        "reason": "except HEL",
-        "start": "2026-12-11T16:00:00Z",
-        "reopen": "2026-12-11T17:00:00Z"
-      },
-      {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
         "start": "2026-12-08T07:30:00Z",
@@ -42,13 +36,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-11T16:57:28Z",
-    "delays_today": 15592,
-    "delays_us": 1212,
-    "cancellations_today": 514,
+    "updated": "2026-12-11T17:13:28Z",
+    "delays_today": 15984,
+    "delays_us": 1310,
+    "cancellations_today": 516,
     "cancellations_us": 50,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
