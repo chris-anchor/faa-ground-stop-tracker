@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11 15:47 UTC",
+  "generatedAt": "2026-12-11 15:56 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-11T15:27:00Z",
+    "updated": "2026-12-11T15:43:00Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -36,7 +36,7 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 10
+    "itemCount": 11
   },
   "flightaware": {
     "updated": "2026-12-11T15:47:41Z",
