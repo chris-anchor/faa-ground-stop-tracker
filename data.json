@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 03:43 UTC",
+  "generatedAt": "2026-12-12 03:52 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -43,7 +43,7 @@
         "max": 288
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
     "updated": "2026-12-12T03:31:21Z",
