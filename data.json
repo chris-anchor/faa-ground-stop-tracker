@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12 04:52 UTC",
+  "generatedAt": "2026-12-12 04:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-12T01:24:33Z",
-    "groundStops": [],
+    "updated": "2026-12-12T04:52:43Z",
+    "groundStops": [
+      {
+        "airport": "SAN",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-12T06:00:00Z"
+      }
+    ],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -46,11 +53,11 @@
     "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-12T04:52:19Z",
+    "updated": "2026-12-12T04:59:54Z",
     "delays_today": 23998,
     "delays_us": 4179,
-    "cancellations_today": 737,
-    "cancellations_us": 135,
+    "cancellations_today": 739,
+    "cancellations_us": 136,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
