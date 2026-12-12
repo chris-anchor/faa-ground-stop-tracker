@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 23:29 UTC",
+  "generatedAt": "2026-12-12 23:38 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -32,12 +32,6 @@
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-13T00:00:00Z"
-      },
-      {
-        "airport": "TEB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-13T00:00:00Z"
       }
     ],
     "airportClosures": [],
@@ -49,14 +43,14 @@
         "max": 541
       }
     ],
-    "itemCount": 13
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-12T23:29:29Z",
+    "updated": "2026-12-12T23:38:37Z",
     "delays_today": 16705,
     "delays_us": 2674,
-    "cancellations_today": 603,
-    "cancellations_us": 74,
+    "cancellations_today": 602,
+    "cancellations_us": 73,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
