@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12 23:46 UTC",
+  "generatedAt": "2026-12-12 23:54 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-12T23:24:23Z",
-    "groundStops": [
-      {
-        "airport": "CDW",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-13T00:00:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -43,13 +36,13 @@
         "max": 541
       }
     ],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-12T23:46:57Z",
+    "updated": "2026-12-12T23:54:49Z",
     "delays_today": 16938,
     "delays_us": 2804,
-    "cancellations_today": 605,
+    "cancellations_today": 606,
     "cancellations_us": 74,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
