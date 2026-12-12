@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12 14:25 UTC",
+  "generatedAt": "2026-12-12 14:34 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,11 +25,18 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-11T12:43:37Z",
-    "groundStops": [],
+    "updated": "2026-12-12T14:30:52Z",
+    "groundStops": [
+      {
+        "airport": "AUS",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-12T16:00:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 8
+    "itemCount": 9
   },
   "flightaware": {
     "updated": "2026-12-12T14:25:40Z",
