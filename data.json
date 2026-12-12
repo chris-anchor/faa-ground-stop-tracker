@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 23:21 UTC",
+  "generatedAt": "2026-12-12 23:29 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,19 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-12T22:59:00Z",
+    "updated": "2026-12-12T23:24:23Z",
     "groundStops": [
       {
         "airport": "CDW",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-13T00:00:00Z"
-      },
-      {
-        "airport": "EWR",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-12T23:30:00Z"
       },
       {
         "airport": "TEB",
@@ -50,15 +44,15 @@
     "groundDelays": [
       {
         "airport": "EWR",
-        "reason": "other",
-        "average": 38.0,
-        "max": 540
+        "reason": "security",
+        "average": 125.0,
+        "max": 541
       }
     ],
     "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-12T23:21:56Z",
+    "updated": "2026-12-12T23:29:29Z",
     "delays_today": 16705,
     "delays_us": 2674,
     "cancellations_today": 603,
