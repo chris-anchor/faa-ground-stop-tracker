@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 08:46 UTC",
+  "generatedAt": "2026-12-13 08:54 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,9 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-11T12:43:37Z",
+    "updated": "2026-12-13T08:50:24Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "SAN",
+        "reason": "Airport closure",
+        "start": "2026-12-13T08:47:00Z",
+        "reopen": "2026-12-13T14:00:00Z"
+      }
+    ],
     "groundDelays": [],
     "itemCount": 6
   },
