@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13 00:55 UTC",
+  "generatedAt": "2026-12-13 01:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-13T00:11:04Z",
-    "groundStops": [
-      {
-        "airport": "TEB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-13T01:15:00Z"
-      }
-    ],
+    "updated": "2026-12-12T23:24:23Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -43,7 +36,7 @@
         "max": 541
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
     "updated": "2026-12-13T00:17:20Z",
