@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 21:01 UTC",
+  "generatedAt": "2026-12-13 21:14 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -30,12 +30,6 @@
     "airportClosures": [],
     "groundDelays": [
       {
-        "airport": "SAN",
-        "reason": "airport volume",
-        "average": 39.0,
-        "max": 86
-      },
-      {
         "airport": "TEB",
         "reason": "airport volume",
         "average": 69.0,
@@ -45,11 +39,11 @@
     "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-13T21:01:52Z",
+    "updated": "2026-12-13T21:14:33Z",
     "delays_today": 18190,
     "delays_us": 3279,
-    "cancellations_today": 639,
-    "cancellations_us": 78,
+    "cancellations_today": 640,
+    "cancellations_us": 79,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
