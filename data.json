@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 23:18 UTC",
+  "generatedAt": "2026-12-13 23:27 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-13T23:02:17Z",
+    "updated": "2026-12-13T23:19:16Z",
     "groundStops": [
       {
-        "airport": "AUS",
+        "airport": "DFW",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-13T23:30:00Z"
+        "end": "2026-12-14T00:15:00Z"
       },
       {
         "airport": "FLL",
@@ -48,13 +48,13 @@
     ],
     "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-13T23:18:19Z",
-    "delays_today": 20114,
-    "delays_us": 4283,
-    "cancellations_today": 742,
+    "updated": "2026-12-13T23:27:44Z",
+    "delays_today": 20409,
+    "delays_us": 4459,
+    "cancellations_today": 771,
     "cancellations_us": 86,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
