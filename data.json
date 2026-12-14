@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14 20:00 UTC",
+  "generatedAt": "2026-12-14 20:15 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T19:22:00Z",
-    "groundStops": [],
+    "updated": "2026-12-14T20:03:03Z",
+    "groundStops": [
+      {
+        "airport": "DCA",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-14T21:00:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -36,14 +43,14 @@
         "max": 212
       }
     ],
-    "itemCount": 9
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-14T20:00:30Z",
+    "updated": "2026-12-14T20:15:58Z",
     "delays_today": 19587,
     "delays_us": 5603,
-    "cancellations_today": 1400,
-    "cancellations_us": 488,
+    "cancellations_today": 1418,
+    "cancellations_us": 497,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
