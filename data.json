@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14 14:32 UTC",
+  "generatedAt": "2026-12-14 14:44 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T14:19:00Z",
-    "groundStops": [
-      {
-        "airport": "TPA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-14T14:45:00Z"
-      }
-    ],
+    "updated": "2026-12-14T14:36:00Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -43,14 +36,14 @@
         "max": 212
       }
     ],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-14T14:17:43Z",
-    "delays_today": 11604,
-    "delays_us": 1478,
-    "cancellations_today": 797,
-    "cancellations_us": 50,
+    "updated": "2026-12-14T14:44:22Z",
+    "delays_today": 12463,
+    "delays_us": 1836,
+    "cancellations_today": 889,
+    "cancellations_us": 132,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
