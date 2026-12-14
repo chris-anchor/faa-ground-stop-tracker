@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 13:51 UTC",
+  "generatedAt": "2026-12-14 13:58 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,14 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T13:43:47Z",
+    "updated": "2026-12-14T13:53:23Z",
     "groundStops": [
-      {
-        "airport": "MCO",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-14T14:30:00Z"
-      },
       {
         "airport": "TPA",
         "reason": "Ground stop",
@@ -48,15 +42,22 @@
         "reopen": "2026-12-14T14:00:00Z"
       }
     ],
-    "groundDelays": [],
+    "groundDelays": [
+      {
+        "airport": "MCO",
+        "reason": "thunderstorms",
+        "average": 110.0,
+        "max": 212
+      }
+    ],
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-14T13:43:08Z",
+    "updated": "2026-12-14T13:58:46Z",
     "delays_today": 11112,
     "delays_us": 1224,
-    "cancellations_today": 778,
-    "cancellations_us": 48,
+    "cancellations_today": 783,
+    "cancellations_us": 50,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
