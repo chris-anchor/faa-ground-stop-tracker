@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14 17:40 UTC",
+  "generatedAt": "2026-12-14 17:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,20 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-14T17:32:00Z",
-    "groundStops": [
-      {
-        "airport": "MCO",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-14T17:45:00Z"
-      },
-      {
-        "airport": "MIA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-14T17:45:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -49,14 +36,14 @@
         "max": 212
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-14T17:40:55Z",
+    "updated": "2026-12-14T17:49:31Z",
     "delays_today": 16537,
     "delays_us": 3857,
-    "cancellations_today": 1164,
-    "cancellations_us": 317,
+    "cancellations_today": 1180,
+    "cancellations_us": 329,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
