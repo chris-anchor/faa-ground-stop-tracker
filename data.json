@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14 20:26 UTC",
+  "generatedAt": "2026-12-14 20:38 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,17 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T20:24:00Z",
-    "groundStops": [
-      {
-        "airport": "DCA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-14T21:00:00Z"
-      }
-    ],
+    "updated": "2026-12-14T20:37:26Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
+      {
+        "airport": "DCA",
+        "reason": "low ceilings",
+        "average": 53.0,
+        "max": 97
+      },
       {
         "airport": "MCO",
         "reason": "thunderstorms",
@@ -46,11 +45,11 @@
     "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-14T20:26:55Z",
+    "updated": "2026-12-14T20:38:14Z",
     "delays_today": 19929,
     "delays_us": 5770,
-    "cancellations_today": 1432,
-    "cancellations_us": 507,
+    "cancellations_today": 1436,
+    "cancellations_us": 511,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
