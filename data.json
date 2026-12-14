@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 17:31 UTC",
+  "generatedAt": "2026-12-14 17:40 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T17:15:00Z",
+    "updated": "2026-12-14T17:32:00Z",
     "groundStops": [
       {
         "airport": "MCO",
@@ -52,11 +52,11 @@
     "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-14T17:31:20Z",
-    "delays_today": 16092,
-    "delays_us": 3665,
-    "cancellations_today": 1161,
-    "cancellations_us": 316,
+    "updated": "2026-12-14T17:40:55Z",
+    "delays_today": 16537,
+    "delays_us": 3857,
+    "cancellations_today": 1164,
+    "cancellations_us": 317,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
