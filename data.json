@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 20:15 UTC",
+  "generatedAt": "2026-12-14 20:26 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T20:03:03Z",
+    "updated": "2026-12-14T20:24:00Z",
     "groundStops": [
       {
         "airport": "DCA",
@@ -46,11 +46,11 @@
     "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-14T20:15:58Z",
-    "delays_today": 19587,
-    "delays_us": 5603,
-    "cancellations_today": 1418,
-    "cancellations_us": 497,
+    "updated": "2026-12-14T20:26:55Z",
+    "delays_today": 19929,
+    "delays_us": 5770,
+    "cancellations_today": 1432,
+    "cancellations_us": 507,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
