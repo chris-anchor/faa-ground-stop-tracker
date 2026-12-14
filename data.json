@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 23:26 UTC",
+  "generatedAt": "2026-12-14 23:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T23:19:33Z",
+    "updated": "2026-12-14T23:29:00Z",
     "groundStops": [
       {
         "airport": "EWR",
@@ -64,11 +64,11 @@
     "itemCount": 15
   },
   "flightaware": {
-    "updated": "2026-12-14T23:26:19Z",
+    "updated": "2026-12-14T23:36:38Z",
     "delays_today": 23038,
     "delays_us": 7618,
-    "cancellations_today": 1593,
-    "cancellations_us": 638,
+    "cancellations_today": 1609,
+    "cancellations_us": 652,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
