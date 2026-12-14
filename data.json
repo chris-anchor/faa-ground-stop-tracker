@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 07:18 UTC",
+  "generatedAt": "2026-12-14 07:42 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,24 +25,17 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T06:16:48Z",
+    "updated": "2026-12-11T12:43:37Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "IDA",
-        "reason": "EXC 20MIN \rPPR 118.5",
-        "start": "2026-12-14T06:13:00Z",
-        "reopen": "2026-12-14T14:00:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 10
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-14T07:18:47Z",
-    "delays_today": 4638,
-    "delays_us": 199,
-    "cancellations_today": 507,
+    "updated": "2026-12-14T07:42:17Z",
+    "delays_today": 5216,
+    "delays_us": 207,
+    "cancellations_today": 517,
     "cancellations_us": 23,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
