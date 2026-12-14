@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 13:58 UTC",
+  "generatedAt": "2026-12-14 14:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T13:53:23Z",
+    "updated": "2026-12-14T14:13:00Z",
     "groundStops": [
       {
         "airport": "TPA",
@@ -34,14 +34,7 @@
         "end": "2026-12-14T14:45:00Z"
       }
     ],
-    "airportClosures": [
-      {
-        "airport": "SAN",
-        "reason": "Airport closure",
-        "start": "2026-12-14T09:00:00Z",
-        "reopen": "2026-12-14T14:00:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [
       {
         "airport": "MCO",
@@ -53,10 +46,10 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-14T13:58:46Z",
-    "delays_today": 11112,
-    "delays_us": 1224,
-    "cancellations_today": 783,
+    "updated": "2026-12-14T14:17:43Z",
+    "delays_today": 11604,
+    "delays_us": 1478,
+    "cancellations_today": 797,
     "cancellations_us": 50,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
