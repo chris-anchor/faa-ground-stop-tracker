@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 00:39 UTC",
+  "generatedAt": "2026-12-15 01:00 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,19 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T00:11:21Z",
+    "updated": "2026-12-15T00:58:40Z",
     "groundStops": [
-      {
-        "airport": "DCA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-15T01:00:00Z"
-      },
       {
         "airport": "LGA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-15T01:00:00Z"
+        "end": "2026-12-15T02:00:00Z"
       }
     ],
     "airportClosures": [],
@@ -45,8 +39,8 @@
       {
         "airport": "DCA",
         "reason": "low ceilings",
-        "average": 53.0,
-        "max": 97
+        "average": 112.0,
+        "max": 302
       },
       {
         "airport": "EWR",
@@ -65,12 +59,6 @@
         "reason": "thunderstorms",
         "average": 61.0,
         "max": 149
-      },
-      {
-        "airport": "MCO",
-        "reason": "thunderstorms",
-        "average": 110.0,
-        "max": 212
       }
     ],
     "itemCount": 14
