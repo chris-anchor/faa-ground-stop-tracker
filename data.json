@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 04:17 UTC",
+  "generatedAt": "2026-12-15 04:33 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -37,12 +37,6 @@
     "airportClosures": [],
     "groundDelays": [
       {
-        "airport": "DCA",
-        "reason": "low ceilings",
-        "average": 112.0,
-        "max": 302
-      },
-      {
         "airport": "JFK",
         "reason": "thunderstorms",
         "average": 102.0,
@@ -55,14 +49,14 @@
         "max": 149
       }
     ],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-15T04:17:22Z",
-    "delays_today": 25857,
-    "delays_us": 9322,
-    "cancellations_today": 1931,
-    "cancellations_us": 918,
+    "updated": "2026-12-15T04:33:15Z",
+    "delays_today": 25948,
+    "delays_us": 9373,
+    "cancellations_today": 1939,
+    "cancellations_us": 924,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
