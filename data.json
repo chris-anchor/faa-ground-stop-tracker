@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15 04:33 UTC",
+  "generatedAt": "2026-12-15 04:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T04:12:27Z",
-    "groundStops": [
-      {
-        "airport": "MCO",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-15T05:00:00Z"
-      }
-    ],
+    "updated": "2026-12-14T23:37:33Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
