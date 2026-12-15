@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 13:17 UTC",
+  "generatedAt": "2026-12-15 13:30 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,15 +25,9 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T12:52:51Z",
+    "updated": "2026-12-15T13:07:00Z",
     "groundStops": [],
     "airportClosures": [
-      {
-        "airport": "RDM",
-        "reason": "Airport closure",
-        "start": "2026-12-15T12:48:00Z",
-        "reopen": "2026-12-15T20:00:00Z"
-      },
       {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
@@ -42,14 +36,14 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 10
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-15T13:00:40Z",
-    "delays_today": 8763,
-    "delays_us": 895,
-    "cancellations_today": 1106,
-    "cancellations_us": 199,
+    "updated": "2026-12-15T13:30:37Z",
+    "delays_today": 9021,
+    "delays_us": 952,
+    "cancellations_today": 1121,
+    "cancellations_us": 200,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
