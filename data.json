@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 05:07 UTC",
+  "generatedAt": "2026-12-15 05:22 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -28,21 +28,8 @@
     "updated": "2026-12-15T05:01:37Z",
     "groundStops": [],
     "airportClosures": [],
-    "groundDelays": [
-      {
-        "airport": "JFK",
-        "reason": "thunderstorms",
-        "average": 102.0,
-        "max": 203
-      },
-      {
-        "airport": "LGA",
-        "reason": "thunderstorms",
-        "average": 61.0,
-        "max": 149
-      }
-    ],
-    "itemCount": 11
+    "groundDelays": [],
+    "itemCount": 9
   },
   "flightaware": {
     "updated": "2026-12-15T05:07:43Z",
