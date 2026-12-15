@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 07:23 UTC",
+  "generatedAt": "2026-12-15 07:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -33,10 +33,16 @@
         "reason": "except HEL OPS",
         "start": "2026-12-15T06:00:00Z",
         "reopen": "2026-12-15T11:00:00Z"
+      },
+      {
+        "airport": "SNA",
+        "reason": "DLY 0730-1415",
+        "start": "2026-12-15T07:30:00Z",
+        "reopen": "2026-12-19T14:15:00Z"
       }
     ],
     "groundDelays": [],
-    "itemCount": 11
+    "itemCount": 12
   },
   "flightaware": {
     "updated": "2026-12-15T07:23:32Z",
