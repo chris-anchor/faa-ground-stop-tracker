@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15 14:29 UTC",
+  "generatedAt": "2026-12-15 14:41 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,27 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T13:46:00Z",
-    "groundStops": [],
+    "updated": "2026-12-15T14:37:40Z",
+    "groundStops": [
+      {
+        "airport": "EWR",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-15T15:30:00Z"
+      },
+      {
+        "airport": "LGA",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-15T15:30:00Z"
+      },
+      {
+        "airport": "TEB",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-15T15:30:00Z"
+      }
+    ],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -43,14 +62,14 @@
         "max": 172
       }
     ],
-    "itemCount": 11
+    "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-15T14:16:09Z",
-    "delays_today": 9689,
-    "delays_us": 1208,
-    "cancellations_today": 1159,
-    "cancellations_us": 204,
+    "updated": "2026-12-15T14:41:22Z",
+    "delays_today": 10374,
+    "delays_us": 1388,
+    "cancellations_today": 1178,
+    "cancellations_us": 211,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
