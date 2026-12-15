@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 00:00 UTC",
+  "generatedAt": "2026-12-15 00:39 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,19 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-14T23:55:00Z",
+    "updated": "2026-12-15T00:11:21Z",
     "groundStops": [
       {
-        "airport": "EWR",
+        "airport": "DCA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-15T00:15:00Z"
+        "end": "2026-12-15T01:00:00Z"
+      },
+      {
+        "airport": "LGA",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-15T01:00:00Z"
       }
     ],
     "airportClosures": [],
@@ -41,6 +47,12 @@
         "reason": "low ceilings",
         "average": 53.0,
         "max": 97
+      },
+      {
+        "airport": "EWR",
+        "reason": "thunderstorms",
+        "average": 68.0,
+        "max": 170
       },
       {
         "airport": "JFK",
@@ -61,14 +73,14 @@
         "max": 212
       }
     ],
-    "itemCount": 15
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-14T23:52:53Z",
-    "delays_today": 23309,
-    "delays_us": 7781,
-    "cancellations_today": 1627,
-    "cancellations_us": 670,
+    "updated": "2026-12-15T00:39:20Z",
+    "delays_today": 23861,
+    "delays_us": 8127,
+    "cancellations_today": 1689,
+    "cancellations_us": 724,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
