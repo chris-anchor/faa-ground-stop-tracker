@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 15:14 UTC",
+  "generatedAt": "2026-12-15 15:28 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,25 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T14:37:40Z",
+    "updated": "2026-12-15T15:17:27Z",
     "groundStops": [
-      {
-        "airport": "EWR",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-15T15:30:00Z"
-      },
       {
         "airport": "LGA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-15T15:30:00Z"
-      },
-      {
-        "airport": "TEB",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-15T15:30:00Z"
+        "end": "2026-12-15T16:15:00Z"
       }
     ],
     "airportClosures": [
@@ -62,14 +50,14 @@
         "max": 172
       }
     ],
-    "itemCount": 13
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-15T15:14:54Z",
-    "delays_today": 10687,
-    "delays_us": 1498,
-    "cancellations_today": 1204,
-    "cancellations_us": 214,
+    "updated": "2026-12-15T15:28:00Z",
+    "delays_today": 11031,
+    "delays_us": 1667,
+    "cancellations_today": 1217,
+    "cancellations_us": 217,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
