@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 18:19 UTC",
+  "generatedAt": "2026-12-15 18:35 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T17:59:00Z",
+    "updated": "2026-12-15T18:27:13Z",
     "groundStops": [
       {
         "airport": "SJC",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-15T18:30:00Z"
+        "end": "2026-12-15T19:30:00Z"
       }
     ],
     "airportClosures": [
@@ -59,11 +59,11 @@
     "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-15T18:19:07Z",
-    "delays_today": 13546,
-    "delays_us": 2792,
-    "cancellations_today": 1351,
-    "cancellations_us": 260,
+    "updated": "2026-12-15T18:35:27Z",
+    "delays_today": 13871,
+    "delays_us": 2952,
+    "cancellations_today": 1367,
+    "cancellations_us": 262,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
