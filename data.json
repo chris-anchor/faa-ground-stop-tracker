@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15 19:38 UTC",
+  "generatedAt": "2026-12-15 19:47 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-15T19:27:00Z",
-    "groundStops": [
-      {
-        "airport": "SJC",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-15T20:30:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -56,14 +49,14 @@
         "max": 226
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-15T19:38:29Z",
-    "delays_today": 14770,
-    "delays_us": 3363,
-    "cancellations_today": 1403,
-    "cancellations_us": 278,
+    "updated": "2026-12-15T19:47:00Z",
+    "delays_today": 15064,
+    "delays_us": 3488,
+    "cancellations_today": 1411,
+    "cancellations_us": 279,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
