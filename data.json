@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 02:54 UTC",
+  "generatedAt": "2026-12-15 03:04 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -43,12 +43,6 @@
         "max": 302
       },
       {
-        "airport": "EWR",
-        "reason": "thunderstorms",
-        "average": 68.0,
-        "max": 170
-      },
-      {
         "airport": "JFK",
         "reason": "thunderstorms",
         "average": 102.0,
@@ -64,11 +58,11 @@
     "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-15T02:44:15Z",
-    "delays_today": 25322,
-    "delays_us": 9026,
-    "cancellations_today": 1861,
-    "cancellations_us": 868,
+    "updated": "2026-12-15T03:04:17Z",
+    "delays_today": 25511,
+    "delays_us": 9138,
+    "cancellations_today": 1877,
+    "cancellations_us": 879,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
