@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 01:55 UTC",
+  "generatedAt": "2026-12-15 02:10 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T00:58:40Z",
+    "updated": "2026-12-15T02:01:39Z",
     "groundStops": [
       {
-        "airport": "LGA",
+        "airport": "MCO",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-15T02:00:00Z"
+        "end": "2026-12-15T03:15:00Z"
       }
     ],
     "airportClosures": [],
@@ -64,11 +64,11 @@
     "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-15T01:55:02Z",
-    "delays_today": 24799,
-    "delays_us": 8702,
-    "cancellations_today": 1805,
-    "cancellations_us": 822,
+    "updated": "2026-12-15T02:10:44Z",
+    "delays_today": 24988,
+    "delays_us": 8818,
+    "cancellations_today": 1818,
+    "cancellations_us": 832,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
