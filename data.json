@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15 23:04 UTC",
+  "generatedAt": "2026-12-15 23:18 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,9 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T22:13:00Z",
+    "updated": "2026-12-15T23:04:00Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "SNA",
-        "reason": "DLY 0730-1415",
-        "start": "2026-12-15T07:30:00Z",
-        "reopen": "2026-12-19T14:15:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [
       {
         "airport": "BOS",
@@ -43,13 +36,13 @@
         "max": 150
       }
     ],
-    "itemCount": 10
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-15T23:04:40Z",
+    "updated": "2026-12-15T23:18:04Z",
     "delays_today": 17627,
     "delays_us": 4711,
-    "cancellations_today": 1504,
+    "cancellations_today": 1509,
     "cancellations_us": 325,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
