@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15 15:56 UTC",
+  "generatedAt": "2026-12-15 16:14 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-15T15:42:00Z",
-    "groundStops": [
-      {
-        "airport": "LGA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-15T16:15:00Z"
-      }
-    ],
+    "updated": "2026-12-15T16:14:45Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -45,19 +38,19 @@
     "groundDelays": [
       {
         "airport": "SFO",
-        "reason": "low ceilings",
-        "average": 81.0,
-        "max": 172
+        "reason": "LOW",
+        "average": 66.0,
+        "max": 226
       }
     ],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-15T15:56:41Z",
-    "delays_today": 11365,
-    "delays_us": 1826,
-    "cancellations_today": 1237,
-    "cancellations_us": 228,
+    "updated": "2026-12-15T16:14:59Z",
+    "delays_today": 11683,
+    "delays_us": 1946,
+    "cancellations_today": 1265,
+    "cancellations_us": 234,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
