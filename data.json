@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 00:44 UTC",
+  "generatedAt": "2026-12-16 00:54 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-16T00:42:03Z",
+    "updated": "2026-12-16T00:44:11Z",
     "groundStops": [
       {
         "airport": "DCA",
@@ -38,6 +38,12 @@
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-16T01:30:00Z"
+      },
+      {
+        "airport": "IAD",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-16T01:45:00Z"
       },
       {
         "airport": "JFK",
@@ -61,14 +67,14 @@
         "max": 150
       }
     ],
-    "itemCount": 13
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-16T00:21:28Z",
-    "delays_today": 18479,
-    "delays_us": 5163,
-    "cancellations_today": 1523,
-    "cancellations_us": 332,
+    "updated": "2026-12-16T00:54:35Z",
+    "delays_today": 18676,
+    "delays_us": 5281,
+    "cancellations_today": 1532,
+    "cancellations_us": 340,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
