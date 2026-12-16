@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 21:59 UTC",
+  "generatedAt": "2026-12-16 22:10 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,14 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-16T21:37:36Z",
+    "updated": "2026-12-16T22:09:44Z",
     "groundStops": [
-      {
-        "airport": "BOS",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-16T22:30:00Z"
-      },
       {
         "airport": "EWR",
         "reason": "Ground stop",
@@ -58,8 +52,8 @@
       {
         "airport": "BOS",
         "reason": "wind",
-        "average": 54.0,
-        "max": 606
+        "average": 105.0,
+        "max": 1440
       },
       {
         "airport": "IAD",
@@ -83,11 +77,11 @@
     "itemCount": 17
   },
   "flightaware": {
-    "updated": "2026-12-16T21:59:09Z",
-    "delays_today": 17878,
-    "delays_us": 3292,
-    "cancellations_today": 937,
-    "cancellations_us": 147,
+    "updated": "2026-12-16T22:10:38Z",
+    "delays_today": 18093,
+    "delays_us": 3397,
+    "cancellations_today": 943,
+    "cancellations_us": 148,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
