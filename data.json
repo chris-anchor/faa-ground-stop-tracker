@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 21:27 UTC",
+  "generatedAt": "2026-12-16 21:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,19 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-16T21:15:00Z",
+    "updated": "2026-12-16T21:30:00Z",
     "groundStops": [
       {
         "airport": "BOS",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-16T22:30:00Z"
+      },
+      {
+        "airport": "EWR",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-16T22:45:00Z"
       }
     ],
     "airportClosures": [
@@ -68,14 +74,14 @@
         "max": 228
       }
     ],
-    "itemCount": 15
+    "itemCount": 17
   },
   "flightaware": {
-    "updated": "2026-12-16T21:27:29Z",
+    "updated": "2026-12-16T21:36:36Z",
     "delays_today": 17619,
     "delays_us": 3176,
-    "cancellations_today": 926,
-    "cancellations_us": 140,
+    "cancellations_today": 930,
+    "cancellations_us": 142,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
