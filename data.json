@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 00:21 UTC",
+  "generatedAt": "2026-12-16 00:44 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,37 +25,31 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-16T00:20:22Z",
+    "updated": "2026-12-16T00:42:03Z",
     "groundStops": [
       {
         "airport": "DCA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-16T01:00:00Z"
+        "end": "2026-12-16T01:45:00Z"
       },
       {
         "airport": "EWR",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-16T01:00:00Z"
-      },
-      {
-        "airport": "IAD",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-16T01:00:00Z"
+        "end": "2026-12-16T01:30:00Z"
       },
       {
         "airport": "JFK",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-16T01:15:00Z"
+        "end": "2026-12-16T01:30:00Z"
       },
       {
         "airport": "LGA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-16T01:00:00Z"
+        "end": "2026-12-16T01:30:00Z"
       }
     ],
     "airportClosures": [],
