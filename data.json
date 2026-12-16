@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 07:59 UTC",
+  "generatedAt": "2026-12-16 08:18 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -42,7 +42,7 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 9
+    "itemCount": 8
   },
   "flightaware": {
     "updated": "2026-12-16T07:52:22Z",
