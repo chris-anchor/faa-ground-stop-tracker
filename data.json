@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 01:40 UTC",
+  "generatedAt": "2026-12-16 01:48 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -59,22 +59,15 @@
       }
     ],
     "airportClosures": [],
-    "groundDelays": [
-      {
-        "airport": "BOS",
-        "reason": "low ceilings",
-        "average": 39.0,
-        "max": 150
-      }
-    ],
-    "itemCount": 15
+    "groundDelays": [],
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-16T01:40:31Z",
+    "updated": "2026-12-16T01:48:16Z",
     "delays_today": 19317,
     "delays_us": 5699,
-    "cancellations_today": 1542,
-    "cancellations_us": 347,
+    "cancellations_today": 1546,
+    "cancellations_us": 351,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
