@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 02:44 UTC",
+  "generatedAt": "2026-12-16 02:51 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -28,12 +28,6 @@
     "updated": "2026-12-16T02:33:22Z",
     "groundStops": [
       {
-        "airport": "JFK",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-16T03:30:00Z"
-      },
-      {
         "airport": "LGA",
         "reason": "Ground stop",
         "scope": "ALL",
@@ -42,14 +36,14 @@
     ],
     "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 12
+    "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-16T02:44:18Z",
+    "updated": "2026-12-16T02:51:37Z",
     "delays_today": 19857,
     "delays_us": 5991,
-    "cancellations_today": 1585,
-    "cancellations_us": 385,
+    "cancellations_today": 1588,
+    "cancellations_us": 387,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
