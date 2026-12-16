@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 18:28 UTC",
+  "generatedAt": "2026-12-16 18:37 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-16T18:28:14Z",
+    "updated": "2026-12-16T18:34:34Z",
     "groundStops": [
       {
         "airport": "LGA",
@@ -50,22 +50,22 @@
         "max": 606
       },
       {
+        "airport": "IAD",
+        "reason": "wind",
+        "average": 67.0,
+        "max": 102
+      },
+      {
         "airport": "LGA",
         "reason": "wind",
         "average": 25.0,
         "max": 61
-      },
-      {
-        "airport": "SAN",
-        "reason": "airport volume",
-        "average": 17.0,
-        "max": 84
       }
     ],
-    "itemCount": 11
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-16T18:28:59Z",
+    "updated": "2026-12-16T18:37:08Z",
     "delays_today": 14742,
     "delays_us": 2028,
     "cancellations_today": 839,
