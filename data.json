@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 00:39 UTC",
+  "generatedAt": "2026-12-17 00:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-17T00:11:31Z",
+    "updated": "2026-12-17T00:48:14Z",
     "groundStops": [
       {
         "airport": "JFK",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-17T01:00:00Z"
+        "end": "2026-12-17T02:00:00Z"
       }
     ],
     "airportClosures": [
@@ -71,11 +71,11 @@
     "itemCount": 15
   },
   "flightaware": {
-    "updated": "2026-12-17T00:39:22Z",
-    "delays_today": 19856,
-    "delays_us": 4273,
-    "cancellations_today": 983,
-    "cancellations_us": 163,
+    "updated": "2026-12-17T00:49:31Z",
+    "delays_today": 20017,
+    "delays_us": 4365,
+    "cancellations_today": 986,
+    "cancellations_us": 165,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
