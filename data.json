@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 18:45 UTC",
+  "generatedAt": "2026-12-17 18:52 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-17T18:09:33Z",
+    "updated": "2026-12-17T18:44:00Z",
     "groundStops": [
       {
         "airport": "FLL",
@@ -59,11 +59,11 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-17T18:45:04Z",
+    "updated": "2026-12-17T18:52:15Z",
     "delays_today": 19144,
     "delays_us": 3817,
-    "cancellations_today": 843,
-    "cancellations_us": 154,
+    "cancellations_today": 861,
+    "cancellations_us": 170,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
