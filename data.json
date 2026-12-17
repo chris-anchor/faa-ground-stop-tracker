@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 18:59 UTC",
+  "generatedAt": "2026-12-17 19:10 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,19 +25,19 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-17T18:44:00Z",
+    "updated": "2026-12-17T19:09:40Z",
     "groundStops": [
       {
         "airport": "FLL",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-17T19:30:00Z"
+        "end": "2026-12-17T20:30:00Z"
       },
       {
         "airport": "MIA",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-17T19:15:00Z"
+        "end": "2026-12-17T20:30:00Z"
       }
     ],
     "airportClosures": [
@@ -59,10 +59,10 @@
     "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-17T18:59:38Z",
-    "delays_today": 19144,
-    "delays_us": 3817,
-    "cancellations_today": 873,
+    "updated": "2026-12-17T19:10:30Z",
+    "delays_today": 19693,
+    "delays_us": 4095,
+    "cancellations_today": 876,
     "cancellations_us": 179,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
