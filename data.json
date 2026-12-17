@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 01:38 UTC",
+  "generatedAt": "2026-12-17 01:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-17T01:03:31Z",
+    "updated": "2026-12-17T00:49:05Z",
     "groundStops": [
       {
         "airport": "JFK",
@@ -35,12 +35,6 @@
       }
     ],
     "airportClosures": [
-      {
-        "airport": "ILG",
-        "reason": "Airport closure",
-        "start": "2026-12-17T01:03:00Z",
-        "reopen": "2026-12-17T12:30:00Z"
-      },
       {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
@@ -80,12 +74,12 @@
         "max": 134
       }
     ],
-    "itemCount": 17
+    "itemCount": 16
   },
   "flightaware": {
-    "updated": "2026-12-17T01:38:26Z",
-    "delays_today": 20346,
-    "delays_us": 4531,
+    "updated": "2026-12-17T01:45:34Z",
+    "delays_today": 20483,
+    "delays_us": 4590,
     "cancellations_today": 1007,
     "cancellations_us": 172,
     "source_url": "https://www.flightaware.com/live/cancelled/"
