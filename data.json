@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 04:55 UTC",
+  "generatedAt": "2026-12-17 05:06 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -37,26 +37,20 @@
     ],
     "groundDelays": [
       {
-        "airport": "LGA",
-        "reason": "wind",
-        "average": 158.0,
-        "max": 281
-      },
-      {
         "airport": "MEM",
         "reason": "wind",
         "average": 37.0,
         "max": 134
       }
     ],
-    "itemCount": 13
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-17T04:55:15Z",
-    "delays_today": 21493,
-    "delays_us": 5004,
-    "cancellations_today": 1061,
-    "cancellations_us": 192,
+    "updated": "2026-12-17T05:06:06Z",
+    "delays_today": 3498,
+    "delays_us": 175,
+    "cancellations_today": 312,
+    "cancellations_us": 33,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
