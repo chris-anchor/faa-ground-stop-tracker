@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17 20:26 UTC",
+  "generatedAt": "2026-12-17 20:35 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-17T20:08:04Z",
-    "groundStops": [
-      {
-        "airport": "FLL",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-17T21:00:00Z"
-      }
-    ],
+    "updated": "2026-12-17T20:34:44Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -44,6 +37,12 @@
     ],
     "groundDelays": [
       {
+        "airport": "FLL",
+        "reason": "thunderstorms",
+        "average": 216.0,
+        "max": 540
+      },
+      {
         "airport": "SAN",
         "reason": "airport volume",
         "average": 23.0,
@@ -53,11 +52,11 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-17T20:26:18Z",
+    "updated": "2026-12-17T20:35:55Z",
     "delays_today": 21324,
     "delays_us": 4892,
-    "cancellations_today": 962,
-    "cancellations_us": 248,
+    "cancellations_today": 978,
+    "cancellations_us": 263,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
