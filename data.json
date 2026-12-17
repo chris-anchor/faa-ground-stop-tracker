@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17 00:49 UTC",
+  "generatedAt": "2026-12-17 00:56 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-17T00:48:14Z",
+    "updated": "2026-12-17T00:49:05Z",
     "groundStops": [
       {
         "airport": "JFK",
@@ -66,16 +66,22 @@
         "reason": "wind",
         "average": 158.0,
         "max": 281
+      },
+      {
+        "airport": "MEM",
+        "reason": "wind",
+        "average": 37.0,
+        "max": 134
       }
     ],
-    "itemCount": 15
+    "itemCount": 16
   },
   "flightaware": {
-    "updated": "2026-12-17T00:49:31Z",
+    "updated": "2026-12-17T00:56:55Z",
     "delays_today": 20017,
     "delays_us": 4365,
-    "cancellations_today": 986,
-    "cancellations_us": 165,
+    "cancellations_today": 988,
+    "cancellations_us": 167,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
