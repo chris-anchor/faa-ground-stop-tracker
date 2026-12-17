@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17 01:45 UTC",
+  "generatedAt": "2026-12-17 01:53 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-17T00:49:05Z",
-    "groundStops": [
-      {
-        "airport": "JFK",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-17T02:00:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -56,12 +49,6 @@
         "max": 166
       },
       {
-        "airport": "JFK",
-        "reason": "wind",
-        "average": 76.0,
-        "max": 140
-      },
-      {
         "airport": "LGA",
         "reason": "wind",
         "average": 158.0,
@@ -74,13 +61,13 @@
         "max": 134
       }
     ],
-    "itemCount": 16
+    "itemCount": 15
   },
   "flightaware": {
-    "updated": "2026-12-17T01:45:34Z",
+    "updated": "2026-12-17T01:53:02Z",
     "delays_today": 20483,
     "delays_us": 4590,
-    "cancellations_today": 1007,
+    "cancellations_today": 1008,
     "cancellations_us": 172,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
