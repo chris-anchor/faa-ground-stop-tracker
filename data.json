@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 04:07 UTC",
+  "generatedAt": "2026-12-18 04:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -41,18 +41,12 @@
         "reason": "THUNDERSTORMS",
         "average": 242.0,
         "max": 775
-      },
-      {
-        "airport": "SFO",
-        "reason": "other",
-        "average": 39.0,
-        "max": 100
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-18T04:07:43Z",
+    "updated": "2026-12-18T04:17:23Z",
     "delays_today": 27230,
     "delays_us": 7714,
     "cancellations_today": 1195,
