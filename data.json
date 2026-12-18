@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 10:52 UTC",
+  "generatedAt": "2026-12-18 10:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -29,12 +29,6 @@
     "groundStops": [],
     "airportClosures": [
       {
-        "airport": "PNS",
-        "reason": "except HEL OPS",
-        "start": "2026-12-18T06:00:00Z",
-        "reopen": "2026-12-18T11:00:00Z"
-      },
-      {
         "airport": "SNA",
         "reason": "DLY 0730-1415",
         "start": "2026-12-16T07:30:00Z",
@@ -42,10 +36,10 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-18T10:52:34Z",
+    "updated": "2026-12-18T10:59:52Z",
     "delays_today": 9941,
     "delays_us": 490,
     "cancellations_today": 749,
