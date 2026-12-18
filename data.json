@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18 20:59 UTC",
+  "generatedAt": "2026-12-18 21:09 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-18T20:14:00Z",
+    "updated": "2026-12-18T21:05:07Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -34,15 +34,21 @@
         "reason": "airport volume",
         "average": 87.0,
         "max": 185
+      },
+      {
+        "airport": "DFW",
+        "reason": "other",
+        "average": 28.0,
+        "max": 93
       }
     ],
     "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-18T20:59:18Z",
-    "delays_today": 23374,
-    "delays_us": 4161,
-    "cancellations_today": 1028,
+    "updated": "2026-12-18T21:09:53Z",
+    "delays_today": 23754,
+    "delays_us": 4322,
+    "cancellations_today": 1030,
     "cancellations_us": 109,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
