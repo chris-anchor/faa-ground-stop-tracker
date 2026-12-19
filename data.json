@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19 03:24 UTC",
+  "generatedAt": "2026-12-19 03:33 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,24 +25,17 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-19T02:25:03Z",
-    "groundStops": [
-      {
-        "airport": "LAX",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-19T03:30:00Z"
-      }
-    ],
+    "updated": "2026-12-18T02:04:00Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [],
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-19T03:24:59Z",
+    "updated": "2026-12-19T03:33:20Z",
     "delays_today": 28898,
     "delays_us": 6717,
-    "cancellations_today": 1166,
+    "cancellations_today": 1169,
     "cancellations_us": 181,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
