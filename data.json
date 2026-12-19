@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 06:54 UTC",
+  "generatedAt": "2026-12-19 07:02 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -27,16 +27,23 @@
   "nas": {
     "updated": "2026-12-19T02:04:00Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "SNA",
+        "reason": "Airport closure",
+        "start": "2026-12-19T07:00:00Z",
+        "reopen": "2026-12-19T14:15:00Z"
+      }
+    ],
     "groundDelays": [],
-    "itemCount": 8
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-19T06:54:11Z",
-    "delays_today": 4896,
-    "delays_us": 241,
-    "cancellations_today": 435,
-    "cancellations_us": 58,
+    "updated": "2026-12-19T07:02:56Z",
+    "delays_today": 5169,
+    "delays_us": 263,
+    "cancellations_today": 436,
+    "cancellations_us": 59,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
