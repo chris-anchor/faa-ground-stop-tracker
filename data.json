@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 01:05 UTC",
+  "generatedAt": "2026-12-19 01:16 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -30,25 +30,19 @@
     "airportClosures": [],
     "groundDelays": [
       {
-        "airport": "DFW",
-        "reason": "other",
-        "average": 28.0,
-        "max": 93
-      },
-      {
         "airport": "YVR",
         "reason": "other",
         "average": 30.0,
         "max": 58
       }
     ],
-    "itemCount": 9
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-19T01:05:07Z",
+    "updated": "2026-12-19T01:16:35Z",
     "delays_today": 27630,
     "delays_us": 6058,
-    "cancellations_today": 1090,
+    "cancellations_today": 1089,
     "cancellations_us": 129,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
