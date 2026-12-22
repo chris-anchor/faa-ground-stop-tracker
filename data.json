@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 05:09 UTC",
+  "generatedAt": "2026-12-22 05:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -41,22 +41,16 @@
         "reason": "snow or ice",
         "average": 112.0,
         "max": 256
-      },
-      {
-        "airport": "YYC",
-        "reason": "snow or ice",
-        "average": 31.0,
-        "max": 125
       }
     ],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-22T05:09:11Z",
+    "updated": "2026-12-22T05:17:55Z",
     "delays_today": 3283,
     "delays_us": 284,
-    "cancellations_today": 336,
-    "cancellations_us": 51,
+    "cancellations_today": 345,
+    "cancellations_us": 58,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
