@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22 22:05 UTC",
+  "generatedAt": "2026-12-22 22:14 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-22T21:47:00Z",
-    "groundStops": [
-      {
-        "airport": "IAH",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-22T22:15:00Z"
-      }
-    ],
+    "updated": "2026-12-22T22:02:00Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -46,10 +39,10 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-22T22:05:56Z",
+    "updated": "2026-12-22T22:14:36Z",
     "delays_today": 19692,
     "delays_us": 4692,
-    "cancellations_today": 809,
+    "cancellations_today": 817,
     "cancellations_us": 241,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
