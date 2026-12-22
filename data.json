@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 11:34 UTC",
+  "generatedAt": "2026-12-22 11:42 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-16T06:22:23Z",
+    "updated": "2026-12-22T11:38:20Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -35,15 +35,22 @@
         "reopen": "2026-12-24T14:15:00Z"
       }
     ],
-    "groundDelays": [],
-    "itemCount": 5
+    "groundDelays": [
+      {
+        "airport": "SLC",
+        "reason": "other",
+        "average": 31.0,
+        "max": 109
+      }
+    ],
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-22T11:34:34Z",
-    "delays_today": 8169,
-    "delays_us": 659,
-    "cancellations_today": 524,
-    "cancellations_us": 122,
+    "updated": "2026-12-22T11:42:11Z",
+    "delays_today": 8480,
+    "delays_us": 696,
+    "cancellations_today": 529,
+    "cancellations_us": 126,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
