@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 17:56 UTC",
+  "generatedAt": "2026-12-22 18:12 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-22T17:06:00Z",
+    "updated": "2026-12-22T17:50:00Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -35,15 +35,8 @@
         "reopen": "2026-12-24T14:15:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "SLC",
-        "reason": "other",
-        "average": 31.0,
-        "max": 109
-      }
-    ],
-    "itemCount": 7
+    "groundDelays": [],
+    "itemCount": 8
   },
   "flightaware": {
     "updated": "2026-12-22T17:56:50Z",
