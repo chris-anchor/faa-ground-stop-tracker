@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23 21:10 UTC",
+  "generatedAt": "2026-12-23 21:18 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-23T20:19:07Z",
-    "groundStops": [
-      {
-        "airport": "RIL",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-23T21:15:00Z"
-      }
-    ],
+    "updated": "2026-12-23T17:29:01Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
@@ -50,14 +43,14 @@
         "max": 257
       }
     ],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-23T21:10:46Z",
+    "updated": "2026-12-23T21:18:38Z",
     "delays_today": 23694,
     "delays_us": 6768,
-    "cancellations_today": 968,
-    "cancellations_us": 369,
+    "cancellations_today": 970,
+    "cancellations_us": 370,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
