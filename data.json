@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 20:13 UTC",
+  "generatedAt": "2026-12-23 20:22 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,19 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-23T19:12:03Z",
+    "updated": "2026-12-23T20:19:07Z",
     "groundStops": [
-      {
-        "airport": "ASE",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-23T20:15:00Z"
-      },
       {
         "airport": "RIL",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2026-12-23T20:15:00Z"
+        "end": "2026-12-23T21:15:00Z"
       }
     ],
     "airportClosures": [
@@ -56,14 +50,14 @@
         "max": 257
       }
     ],
-    "itemCount": 12
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-23T20:01:49Z",
-    "delays_today": 22281,
-    "delays_us": 5997,
-    "cancellations_today": 917,
-    "cancellations_us": 336,
+    "updated": "2026-12-23T20:22:26Z",
+    "delays_today": 22724,
+    "delays_us": 6214,
+    "cancellations_today": 930,
+    "cancellations_us": 345,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
