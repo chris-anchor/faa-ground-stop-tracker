@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 20:52 UTC",
+  "generatedAt": "2026-12-23 20:59 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-23T20:19:07Z",
+    "updated": "2026-12-23T20:34:00Z",
     "groundStops": [
       {
         "airport": "RIL",
@@ -50,14 +50,14 @@
         "max": 257
       }
     ],
-    "itemCount": 12
+    "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-23T20:52:36Z",
+    "updated": "2026-12-23T20:59:52Z",
     "delays_today": 23220,
     "delays_us": 6467,
-    "cancellations_today": 958,
-    "cancellations_us": 364,
+    "cancellations_today": 962,
+    "cancellations_us": 366,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
