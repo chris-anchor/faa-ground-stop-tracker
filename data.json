@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 21:42 UTC",
+  "generatedAt": "2026-12-23 21:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-23T17:29:01Z",
+    "updated": "2026-12-23T21:47:31Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -37,20 +37,26 @@
     ],
     "groundDelays": [
       {
+        "airport": "JFK",
+        "reason": "wind",
+        "average": 50.0,
+        "max": 144
+      },
+      {
         "airport": "MSP",
         "reason": "snow or ice",
         "average": 134.0,
         "max": 257
       }
     ],
-    "itemCount": 11
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-23T21:42:09Z",
+    "updated": "2026-12-23T21:49:57Z",
     "delays_today": 24588,
     "delays_us": 7217,
-    "cancellations_today": 989,
-    "cancellations_us": 384,
+    "cancellations_today": 997,
+    "cancellations_us": 392,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
