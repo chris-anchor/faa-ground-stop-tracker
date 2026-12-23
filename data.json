@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 01:41 UTC",
+  "generatedAt": "2026-12-23 01:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-23T00:40:16Z",
+    "updated": "2026-12-23T01:46:37Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -36,6 +36,12 @@
       }
     ],
     "groundDelays": [
+      {
+        "airport": "LAS",
+        "reason": "other",
+        "average": 87.0,
+        "max": 145
+      },
       {
         "airport": "MEM",
         "reason": "wind",
