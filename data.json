@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 00:28 UTC",
+  "generatedAt": "2026-12-23 00:46 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-22T23:17:00Z",
+    "updated": "2026-12-23T00:40:16Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -35,15 +35,22 @@
         "reopen": "2026-12-24T14:15:00Z"
       }
     ],
-    "groundDelays": [],
-    "itemCount": 10
+    "groundDelays": [
+      {
+        "airport": "MEM",
+        "reason": "wind",
+        "average": 79.0,
+        "max": 103
+      }
+    ],
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-23T00:28:29Z",
-    "delays_today": 21866,
-    "delays_us": 5877,
-    "cancellations_today": 846,
-    "cancellations_us": 253,
+    "updated": "2026-12-23T00:46:58Z",
+    "delays_today": 22094,
+    "delays_us": 6012,
+    "cancellations_today": 848,
+    "cancellations_us": 254,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
