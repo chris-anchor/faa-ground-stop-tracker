@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 14:00 UTC",
+  "generatedAt": "2026-12-24 14:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-24T13:23:42Z",
+    "updated": "2026-12-24T14:13:00Z",
     "groundStops": [
       {
         "airport": "LGA",
