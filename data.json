@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 23:31 UTC",
+  "generatedAt": "2026-12-24 23:39 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-24T23:17:33Z",
+    "updated": "2026-12-24T23:36:55Z",
     "groundStops": [
       {
         "airport": "MCO",
@@ -42,22 +42,15 @@
         "reopen": "2026-12-25T17:00:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "JFK",
-        "reason": "wind",
-        "average": 93.0,
-        "max": 243
-      }
-    ],
-    "itemCount": 10
+    "groundDelays": [],
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-24T23:31:44Z",
+    "updated": "2026-12-24T23:39:19Z",
     "delays_today": 20288,
     "delays_us": 6405,
-    "cancellations_today": 1240,
-    "cancellations_us": 695,
+    "cancellations_today": 1245,
+    "cancellations_us": 699,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
