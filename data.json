@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 02:26 UTC",
+  "generatedAt": "2026-12-24 02:35 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -52,7 +52,7 @@
     "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-24T02:26:24Z",
+    "updated": "2026-12-24T02:35:25Z",
     "delays_today": 28896,
     "delays_us": 9801,
     "cancellations_today": 1083,
