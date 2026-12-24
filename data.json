@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 15:44 UTC",
+  "generatedAt": "2026-12-24 15:52 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-24T15:34:00Z",
+    "updated": "2026-12-24T15:41:00Z",
     "groundStops": [
       {
         "airport": "EWR",
@@ -62,7 +62,7 @@
         "max": 98
       }
     ],
-    "itemCount": 12
+    "itemCount": 13
   },
   "flightaware": {
     "updated": "2026-12-24T15:44:49Z",
