@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24 20:57 UTC",
+  "generatedAt": "2026-12-24 21:09 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,20 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-24T20:25:00Z",
-    "groundStops": [
-      {
-        "airport": "JFK",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-24T21:00:00Z"
-      },
-      {
-        "airport": "TPA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-24T21:00:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "CDW",
@@ -68,14 +55,14 @@
         "max": 144
       }
     ],
-    "itemCount": 14
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-24T20:57:23Z",
-    "delays_today": 18148,
-    "delays_us": 5187,
-    "cancellations_today": 1135,
-    "cancellations_us": 604,
+    "updated": "2026-12-24T21:09:56Z",
+    "delays_today": 18508,
+    "delays_us": 5391,
+    "cancellations_today": 1146,
+    "cancellations_us": 614,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
