@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 17:42 UTC",
+  "generatedAt": "2026-12-24 17:49 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-24T17:19:13Z",
+    "updated": "2026-12-24T17:47:09Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -47,16 +47,22 @@
         "reason": "wind",
         "average": 93.0,
         "max": 243
+      },
+      {
+        "airport": "MSP",
+        "reason": "disabled aircraft on the runway",
+        "average": 63.0,
+        "max": 144
       }
     ],
-    "itemCount": 10
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-24T17:42:34Z",
+    "updated": "2026-12-24T17:49:51Z",
     "delays_today": 15246,
     "delays_us": 3469,
-    "cancellations_today": 982,
-    "cancellations_us": 508,
+    "cancellations_today": 987,
+    "cancellations_us": 513,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
