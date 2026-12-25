@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 10:46 UTC",
+  "generatedAt": "2026-12-25 10:54 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,9 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-25T05:09:52Z",
+    "updated": "2026-12-25T10:48:37Z",
     "groundStops": [],
     "airportClosures": [
+      {
+        "airport": "BGM",
+        "reason": "Airport closure",
+        "start": "2026-12-25T10:46:00Z",
+        "reopen": "2026-12-25T15:30:00Z"
+      },
       {
         "airport": "CDW",
         "reason": "Airport closure",
@@ -42,13 +48,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 7
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-25T10:46:32Z",
+    "updated": "2026-12-25T10:54:10Z",
     "delays_today": 7151,
     "delays_us": 467,
-    "cancellations_today": 643,
+    "cancellations_today": 644,
     "cancellations_us": 272,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
