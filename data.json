@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 15:58 UTC",
+  "generatedAt": "2026-12-25 16:12 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-25T14:43:27Z",
+    "updated": "2026-12-25T16:00:15Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -36,20 +36,20 @@
       },
       {
         "airport": "LMT",
-        "reason": "EXC 2HR \rPPR 133.975/541-891-2620",
-        "start": "2026-12-25T06:00:00Z",
-        "reopen": "2026-12-25T16:00:00Z"
+        "reason": "EXC 2HR \rPPR 541-891-2620",
+        "start": "2026-12-25T15:57:00Z",
+        "reopen": "2026-12-25T19:00:00Z"
       }
     ],
     "groundDelays": [],
-    "itemCount": 9
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-25T15:58:12Z",
-    "delays_today": 10933,
-    "delays_us": 1381,
-    "cancellations_today": 790,
-    "cancellations_us": 332,
+    "updated": "2026-12-25T16:12:27Z",
+    "delays_today": 11144,
+    "delays_us": 1475,
+    "cancellations_today": 807,
+    "cancellations_us": 343,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
