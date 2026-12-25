@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 14:51 UTC",
+  "generatedAt": "2026-12-25 14:58 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -29,12 +29,6 @@
     "groundStops": [],
     "airportClosures": [
       {
-        "airport": "BGM",
-        "reason": "Airport closure",
-        "start": "2026-12-25T10:46:00Z",
-        "reopen": "2026-12-25T15:30:00Z"
-      },
-      {
         "airport": "CDW",
         "reason": "except HEL",
         "start": "2026-12-25T14:42:00Z",
@@ -48,13 +42,13 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-25T14:27:46Z",
-    "delays_today": 10014,
-    "delays_us": 1038,
-    "cancellations_today": 735,
+    "updated": "2026-12-25T14:58:23Z",
+    "delays_today": 10273,
+    "delays_us": 1124,
+    "cancellations_today": 745,
     "cancellations_us": 308,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
