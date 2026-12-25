@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 16:58 UTC",
+  "generatedAt": "2026-12-25 17:10 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -29,12 +29,6 @@
     "groundStops": [],
     "airportClosures": [
       {
-        "airport": "CDW",
-        "reason": "except HEL",
-        "start": "2026-12-25T14:42:00Z",
-        "reopen": "2026-12-25T17:00:00Z"
-      },
-      {
         "airport": "LMT",
         "reason": "EXC 2HR \rPPR 541-891-2620",
         "start": "2026-12-25T15:57:00Z",
@@ -42,7 +36,7 @@
       }
     ],
     "groundDelays": [],
-    "itemCount": 10
+    "itemCount": 9
   },
   "flightaware": {
     "updated": "2026-12-25T16:58:44Z",
