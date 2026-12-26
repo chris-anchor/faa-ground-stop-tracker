@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 16:31 UTC",
+  "generatedAt": "2026-12-26 16:38 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-26T16:23:00Z",
+    "updated": "2026-12-26T16:33:54Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -38,8 +38,8 @@
       {
         "airport": "ASE",
         "reason": "airport volume",
-        "average": 119.0,
-        "max": 279
+        "average": 205.0,
+        "max": 635
       },
       {
         "airport": "EGE",
@@ -75,11 +75,11 @@
     "itemCount": 17
   },
   "flightaware": {
-    "updated": "2026-12-26T16:23:23Z",
+    "updated": "2026-12-26T16:38:26Z",
     "delays_today": 15540,
     "delays_us": 2728,
-    "cancellations_today": 697,
-    "cancellations_us": 246,
+    "cancellations_today": 714,
+    "cancellations_us": 251,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
