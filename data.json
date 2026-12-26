@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26 22:10 UTC",
+  "generatedAt": "2026-12-26 22:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -26,14 +26,7 @@
   },
   "nas": {
     "updated": "2026-12-26T22:00:00Z",
-    "groundStops": [
-      {
-        "airport": "EGE",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-26T22:30:00Z"
-      }
-    ],
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -41,18 +34,6 @@
         "reason": "airport volume",
         "average": 185.0,
         "max": 275
-      },
-      {
-        "airport": "ASE",
-        "reason": "airport volume",
-        "average": 205.0,
-        "max": 635
-      },
-      {
-        "airport": "EGE",
-        "reason": "airport volume",
-        "average": 62.0,
-        "max": 145
       },
       {
         "airport": "HDN",
@@ -85,14 +66,14 @@
         "max": 159
       }
     ],
-    "itemCount": 16
+    "itemCount": 15
   },
   "flightaware": {
-    "updated": "2026-12-26T22:10:01Z",
+    "updated": "2026-12-26T22:17:29Z",
     "delays_today": 21987,
     "delays_us": 6128,
-    "cancellations_today": 884,
-    "cancellations_us": 338,
+    "cancellations_today": 889,
+    "cancellations_us": 340,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
