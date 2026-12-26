@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 17:01 UTC",
+  "generatedAt": "2026-12-26 17:10 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -67,7 +67,7 @@
       },
       {
         "airport": "SUA",
-        "reason": "VOLUME",
+        "reason": "airport volume",
         "average": 145.0,
         "max": 301
       },
@@ -81,11 +81,11 @@
     "itemCount": 19
   },
   "flightaware": {
-    "updated": "2026-12-26T17:01:36Z",
+    "updated": "2026-12-26T17:10:20Z",
     "delays_today": 16256,
     "delays_us": 3109,
-    "cancellations_today": 742,
-    "cancellations_us": 269,
+    "cancellations_today": 751,
+    "cancellations_us": 278,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
