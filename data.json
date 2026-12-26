@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 22:56 UTC",
+  "generatedAt": "2026-12-26 23:07 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -36,12 +36,6 @@
         "max": 275
       },
       {
-        "airport": "RIL",
-        "reason": "airport volume",
-        "average": 78.0,
-        "max": 173
-      },
-      {
         "airport": "SFO",
         "reason": "other",
         "average": 89.0,
@@ -54,14 +48,14 @@
         "max": 301
       }
     ],
-    "itemCount": 14
+    "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-26T22:56:16Z",
-    "delays_today": 22547,
-    "delays_us": 6419,
-    "cancellations_today": 891,
-    "cancellations_us": 342,
+    "updated": "2026-12-26T23:07:13Z",
+    "delays_today": 22852,
+    "delays_us": 6603,
+    "cancellations_today": 894,
+    "cancellations_us": 343,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
