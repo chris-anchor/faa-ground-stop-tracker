@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 22:17 UTC",
+  "generatedAt": "2026-12-26 22:24 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -36,12 +36,6 @@
         "max": 275
       },
       {
-        "airport": "HDN",
-        "reason": "airport volume",
-        "average": 71.0,
-        "max": 146
-      },
-      {
         "airport": "RIL",
         "reason": "airport volume",
         "average": 78.0,
@@ -58,22 +52,16 @@
         "reason": "airport volume",
         "average": 145.0,
         "max": 301
-      },
-      {
-        "airport": "TEX",
-        "reason": "airport volume",
-        "average": 95.0,
-        "max": 159
       }
     ],
-    "itemCount": 15
+    "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-26T22:17:29Z",
-    "delays_today": 21987,
-    "delays_us": 6128,
-    "cancellations_today": 889,
-    "cancellations_us": 340,
+    "updated": "2026-12-26T22:24:57Z",
+    "delays_today": 22293,
+    "delays_us": 6303,
+    "cancellations_today": 891,
+    "cancellations_us": 341,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
