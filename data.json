@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 16:53 UTC",
+  "generatedAt": "2026-12-26 17:01 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-26T16:41:00Z",
+    "updated": "2026-12-26T17:01:26Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -66,20 +66,26 @@
         "max": 346
       },
       {
+        "airport": "SUA",
+        "reason": "VOLUME",
+        "average": 145.0,
+        "max": 301
+      },
+      {
         "airport": "TEX",
         "reason": "airport volume",
         "average": 95.0,
         "max": 159
       }
     ],
-    "itemCount": 17
+    "itemCount": 19
   },
   "flightaware": {
-    "updated": "2026-12-26T16:53:47Z",
-    "delays_today": 15895,
-    "delays_us": 2909,
-    "cancellations_today": 729,
-    "cancellations_us": 261,
+    "updated": "2026-12-26T17:01:36Z",
+    "delays_today": 16256,
+    "delays_us": 3109,
+    "cancellations_today": 742,
+    "cancellations_us": 269,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
