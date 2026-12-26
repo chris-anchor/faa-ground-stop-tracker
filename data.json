@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26 12:57 UTC",
+  "generatedAt": "2026-12-26 13:09 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,18 +25,43 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-26T12:52:22Z",
+    "updated": "2026-12-26T13:06:58Z",
     "groundStops": [],
     "airportClosures": [],
-    "groundDelays": [],
-    "itemCount": 5
+    "groundDelays": [
+      {
+        "airport": "ASE",
+        "reason": "airport volume",
+        "average": 119.0,
+        "max": 279
+      },
+      {
+        "airport": "EGE",
+        "reason": "airport volume",
+        "average": 62.0,
+        "max": 145
+      },
+      {
+        "airport": "HDN",
+        "reason": "airport volume",
+        "average": 71.0,
+        "max": 146
+      },
+      {
+        "airport": "RIL",
+        "reason": "airport volume",
+        "average": 78.0,
+        "max": 173
+      }
+    ],
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-26T12:57:54Z",
-    "delays_today": 11225,
-    "delays_us": 1211,
-    "cancellations_today": 541,
-    "cancellations_us": 163,
+    "updated": "2026-12-26T13:09:45Z",
+    "delays_today": 11574,
+    "delays_us": 1297,
+    "cancellations_today": 544,
+    "cancellations_us": 164,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
