@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 23:48 UTC",
+  "generatedAt": "2026-12-27 23:55 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T23:38:18Z",
+    "updated": "2026-12-27T23:49:54Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -37,9 +37,9 @@
       },
       {
         "airport": "SFO",
-        "reason": "low ceilings",
-        "average": 54.0,
-        "max": 207
+        "reason": "other",
+        "average": 147.0,
+        "max": 307
       }
     ],
     "itemCount": 12
