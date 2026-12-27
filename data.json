@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 20:26 UTC",
+  "generatedAt": "2026-12-27 20:34 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,14 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T20:25:00Z",
+    "updated": "2026-12-27T20:31:03Z",
     "groundStops": [
-      {
-        "airport": "ASE",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-27T20:30:00Z"
-      },
       {
         "airport": "FLL",
         "reason": "Ground stop",
@@ -50,9 +44,9 @@
       },
       {
         "airport": "ASE",
-        "reason": "airport volume",
-        "average": 68.0,
-        "max": 198
+        "reason": "airspace volume",
+        "average": 152.0,
+        "max": 570
       },
       {
         "airport": "EGE",
@@ -112,11 +106,11 @@
     "itemCount": 19
   },
   "flightaware": {
-    "updated": "2026-12-27T20:18:53Z",
-    "delays_today": 21826,
-    "delays_us": 4801,
-    "cancellations_today": 852,
-    "cancellations_us": 326,
+    "updated": "2026-12-27T20:34:38Z",
+    "delays_today": 22266,
+    "delays_us": 5005,
+    "cancellations_today": 856,
+    "cancellations_us": 327,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
