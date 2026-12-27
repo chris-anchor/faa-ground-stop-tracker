@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 21:55 UTC",
+  "generatedAt": "2026-12-27 22:05 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -42,22 +42,10 @@
         "max": 125
       },
       {
-        "airport": "GUC",
-        "reason": "airspace volume",
-        "average": 101.0,
-        "max": 156
-      },
-      {
         "airport": "HDN",
         "reason": "airport volume",
         "average": 129.0,
         "max": 290
-      },
-      {
-        "airport": "MTJ",
-        "reason": "airspace volume",
-        "average": 106.0,
-        "max": 135
       },
       {
         "airport": "RIL",
@@ -90,7 +78,7 @@
         "max": 283
       }
     ],
-    "itemCount": 21
+    "itemCount": 19
   },
   "flightaware": {
     "updated": "2026-12-27T21:55:07Z",
