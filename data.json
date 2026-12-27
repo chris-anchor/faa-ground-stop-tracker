@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 17:01 UTC",
+  "generatedAt": "2026-12-27 17:10 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T17:00:00Z",
+    "updated": "2026-12-27T17:03:42Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -66,6 +66,12 @@
         "max": 89
       },
       {
+        "airport": "SAN",
+        "reason": "airport volume",
+        "average": 24.0,
+        "max": 64
+      },
+      {
         "airport": "SFO",
         "reason": "low ceilings",
         "average": 54.0,
@@ -87,7 +93,7 @@
     "itemCount": 21
   },
   "flightaware": {
-    "updated": "2026-12-27T17:01:26Z",
+    "updated": "2026-12-27T17:10:16Z",
     "delays_today": 17569,
     "delays_us": 2962,
     "cancellations_today": 778,
