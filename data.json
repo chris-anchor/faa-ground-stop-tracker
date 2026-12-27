@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 19:43 UTC",
+  "generatedAt": "2026-12-27 19:51 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T19:42:59Z",
+    "updated": "2026-12-27T19:46:00Z",
     "groundStops": [
       {
         "airport": "ASE",
@@ -106,10 +106,10 @@
     "itemCount": 20
   },
   "flightaware": {
-    "updated": "2026-12-27T19:43:52Z",
+    "updated": "2026-12-27T19:51:07Z",
     "delays_today": 21396,
     "delays_us": 4610,
-    "cancellations_today": 835,
+    "cancellations_today": 837,
     "cancellations_us": 322,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
