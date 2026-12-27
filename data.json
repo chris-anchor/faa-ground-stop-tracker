@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 17:17 UTC",
+  "generatedAt": "2026-12-27 17:24 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T17:14:00Z",
+    "updated": "2026-12-27T17:22:28Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -60,6 +60,12 @@
         "max": 290
       },
       {
+        "airport": "MTJ",
+        "reason": "airspace volume",
+        "average": 106.0,
+        "max": 135
+      },
+      {
         "airport": "RIL",
         "reason": "airport volume",
         "average": 33.0,
@@ -90,13 +96,13 @@
         "max": 283
       }
     ],
-    "itemCount": 19
+    "itemCount": 21
   },
   "flightaware": {
-    "updated": "2026-12-27T17:17:37Z",
-    "delays_today": 17569,
-    "delays_us": 2962,
-    "cancellations_today": 781,
+    "updated": "2026-12-27T17:24:52Z",
+    "delays_today": 18111,
+    "delays_us": 3239,
+    "cancellations_today": 783,
     "cancellations_us": 298,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
