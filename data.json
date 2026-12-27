@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 23:40 UTC",
+  "generatedAt": "2026-12-27 23:48 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -30,12 +30,6 @@
     "airportClosures": [],
     "groundDelays": [
       {
-        "airport": "RIL",
-        "reason": "airport volume",
-        "average": 33.0,
-        "max": 89
-      },
-      {
         "airport": "SAN",
         "reason": "airport volume",
         "average": 40.0,
@@ -48,14 +42,14 @@
         "max": 207
       }
     ],
-    "itemCount": 13
+    "itemCount": 12
   },
   "flightaware": {
-    "updated": "2026-12-27T23:40:39Z",
+    "updated": "2026-12-27T23:48:09Z",
     "delays_today": 26181,
     "delays_us": 6997,
-    "cancellations_today": 896,
-    "cancellations_us": 346,
+    "cancellations_today": 898,
+    "cancellations_us": 348,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
