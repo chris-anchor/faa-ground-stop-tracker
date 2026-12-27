@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 23:33 UTC",
+  "generatedAt": "2026-12-27 23:40 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,10 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T23:25:00Z",
+    "updated": "2026-12-27T23:38:18Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
-      {
-        "airport": "ASE",
-        "reason": "airspace volume",
-        "average": 152.0,
-        "max": 570
-      },
       {
         "airport": "RIL",
         "reason": "airport volume",
@@ -44,8 +38,8 @@
       {
         "airport": "SAN",
         "reason": "airport volume",
-        "average": 24.0,
-        "max": 64
+        "average": 40.0,
+        "max": 101
       },
       {
         "airport": "SFO",
@@ -54,13 +48,13 @@
         "max": 207
       }
     ],
-    "itemCount": 15
+    "itemCount": 13
   },
   "flightaware": {
-    "updated": "2026-12-27T23:33:24Z",
-    "delays_today": 25825,
-    "delays_us": 6786,
-    "cancellations_today": 895,
+    "updated": "2026-12-27T23:40:39Z",
+    "delays_today": 26181,
+    "delays_us": 6997,
+    "cancellations_today": 896,
     "cancellations_us": 346,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
