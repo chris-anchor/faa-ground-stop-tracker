@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 22:51 UTC",
+  "generatedAt": "2026-12-27 22:58 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-27T22:33:00Z",
+    "updated": "2026-12-27T22:52:00Z",
     "groundStops": [
       {
         "airport": "ASE",
@@ -73,10 +73,10 @@
         "max": 207
       }
     ],
-    "itemCount": 17
+    "itemCount": 15
   },
   "flightaware": {
-    "updated": "2026-12-27T22:51:01Z",
+    "updated": "2026-12-27T22:58:15Z",
     "delays_today": 25240,
     "delays_us": 6490,
     "cancellations_today": 884,
