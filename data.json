@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 22:49 UTC",
+  "generatedAt": "2026-12-28 22:56 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,10 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-28T22:32:00Z",
+    "updated": "2026-12-28T22:52:38Z",
     "groundStops": [
       {
         "airport": "MIA",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-28T23:00:00Z"
-      },
-      {
-        "airport": "YUL",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2026-12-28T23:00:00Z"
@@ -53,16 +47,22 @@
         "reason": "wind",
         "average": 90.0,
         "max": 198
+      },
+      {
+        "airport": "YUL",
+        "reason": "snow or ice",
+        "average": 56.0,
+        "max": 104
       }
     ],
     "itemCount": 11
   },
   "flightaware": {
-    "updated": "2026-12-28T22:49:07Z",
+    "updated": "2026-12-28T22:56:33Z",
     "delays_today": 21639,
     "delays_us": 6078,
-    "cancellations_today": 1710,
-    "cancellations_us": 1152,
+    "cancellations_today": 1713,
+    "cancellations_us": 1155,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
