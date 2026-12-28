@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 22:31 UTC",
+  "generatedAt": "2026-12-28 22:40 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -43,12 +43,6 @@
     "airportClosures": [],
     "groundDelays": [
       {
-        "airport": "ASE",
-        "reason": "airport volume",
-        "average": 48.0,
-        "max": 151
-      },
-      {
         "airport": "EWR",
         "reason": "wind",
         "average": 114.0,
@@ -61,14 +55,14 @@
         "max": 198
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-28T22:31:04Z",
-    "delays_today": 21310,
+    "updated": "2026-12-28T22:40:20Z",
+    "delays_today": 21639,
     "delays_us": 5902,
-    "cancellations_today": 1697,
-    "cancellations_us": 1142,
+    "cancellations_today": 1703,
+    "cancellations_us": 1147,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
