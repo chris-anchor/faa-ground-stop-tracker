@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 11:37 UTC",
+  "generatedAt": "2026-12-28 11:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,11 +25,24 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-11-26T12:52:22Z",
+    "updated": "2026-12-28T11:44:22Z",
     "groundStops": [],
     "airportClosures": [],
-    "groundDelays": [],
-    "itemCount": 4
+    "groundDelays": [
+      {
+        "airport": "ASE",
+        "reason": "airport volume",
+        "average": 48.0,
+        "max": 151
+      },
+      {
+        "airport": "HDN",
+        "reason": "airport volume",
+        "average": 40.0,
+        "max": 93
+      }
+    ],
+    "itemCount": 6
   },
   "flightaware": {
     "updated": "2026-12-28T11:37:15Z",
