@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 19:09 UTC",
+  "generatedAt": "2026-12-29 19:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-29T18:53:33Z",
+    "updated": "2026-12-29T19:12:00Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -49,12 +49,6 @@
         "max": 97
       },
       {
-        "airport": "HDN",
-        "reason": "airport volume",
-        "average": 45.0,
-        "max": 117
-      },
-      {
         "airport": "SFO",
         "reason": "wind",
         "average": 199.0,
@@ -64,10 +58,10 @@
     "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-29T19:09:51Z",
+    "updated": "2026-12-29T19:17:30Z",
     "delays_today": 17032,
     "delays_us": 4331,
-    "cancellations_today": 860,
+    "cancellations_today": 867,
     "cancellations_us": 367,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
