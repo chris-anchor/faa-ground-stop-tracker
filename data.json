@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 21:29 UTC",
+  "generatedAt": "2026-12-29 21:37 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -27,14 +27,7 @@
   "nas": {
     "updated": "2026-12-29T18:53:33Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "SNA",
-        "reason": "DLY 0700-1415",
-        "start": "2026-12-29T07:00:00Z",
-        "reopen": "2026-12-31T14:15:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [
       {
         "airport": "APF",
@@ -55,13 +48,13 @@
         "max": 331
       }
     ],
-    "itemCount": 11
+    "itemCount": 10
   },
   "flightaware": {
-    "updated": "2026-12-29T21:29:59Z",
+    "updated": "2026-12-29T21:37:36Z",
     "delays_today": 19500,
     "delays_us": 5596,
-    "cancellations_today": 918,
+    "cancellations_today": 920,
     "cancellations_us": 388,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
