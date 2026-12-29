@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 07:10 UTC",
+  "generatedAt": "2026-12-29 07:20 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-29T02:39:06Z",
+    "updated": "2026-12-26T15:29:48Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -35,15 +35,8 @@
         "reopen": "2026-12-31T14:15:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "SFO",
-        "reason": "wind",
-        "average": 90.0,
-        "max": 256
-      }
-    ],
-    "itemCount": 8
+    "groundDelays": [],
+    "itemCount": 6
   },
   "flightaware": {
     "updated": "2026-12-29T07:10:55Z",
