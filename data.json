@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 03:54 UTC",
+  "generatedAt": "2026-12-29 04:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -30,12 +30,6 @@
     "airportClosures": [],
     "groundDelays": [
       {
-        "airport": "EWR",
-        "reason": "wind",
-        "average": 115.0,
-        "max": 523
-      },
-      {
         "airport": "SAN",
         "reason": "airport volume",
         "average": 36.0,
@@ -48,14 +42,14 @@
         "max": 256
       }
     ],
-    "itemCount": 8
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-29T03:54:59Z",
-    "delays_today": 24800,
-    "delays_us": 8028,
-    "cancellations_today": 1794,
-    "cancellations_us": 1214,
+    "updated": "2026-12-29T04:13:59Z",
+    "delays_today": 24896,
+    "delays_us": 8084,
+    "cancellations_today": 1799,
+    "cancellations_us": 1215,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
