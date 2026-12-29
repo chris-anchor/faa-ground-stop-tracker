@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 15:58 UTC",
+  "generatedAt": "2026-12-29 16:13 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-29T15:28:00Z",
+    "updated": "2026-12-29T16:08:11Z",
     "groundStops": [],
     "airportClosures": [
       {
@@ -36,6 +36,12 @@
       }
     ],
     "groundDelays": [
+      {
+        "airport": "APF",
+        "reason": "airport volume",
+        "average": 74.0,
+        "max": 220
+      },
       {
         "airport": "HDN",
         "reason": "airport volume",
@@ -49,14 +55,14 @@
         "max": 331
       }
     ],
-    "itemCount": 15
+    "itemCount": 16
   },
   "flightaware": {
-    "updated": "2026-12-29T15:58:22Z",
-    "delays_today": 13368,
-    "delays_us": 2422,
-    "cancellations_today": 729,
-    "cancellations_us": 290,
+    "updated": "2026-12-29T16:13:09Z",
+    "delays_today": 13715,
+    "delays_us": 2606,
+    "cancellations_today": 740,
+    "cancellations_us": 295,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
