@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30 04:14 UTC",
+  "generatedAt": "2026-12-30 04:26 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,15 +25,8 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-30T03:27:19Z",
-    "groundStops": [
-      {
-        "airport": "SFO",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-30T04:30:00Z"
-      }
-    ],
+    "updated": "2026-12-30T04:19:30Z",
+    "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -45,18 +38,18 @@
       {
         "airport": "SFO",
         "reason": "wind",
-        "average": 286.0,
-        "max": 910
+        "average": 325.0,
+        "max": 981
       }
     ],
     "itemCount": 7
   },
   "flightaware": {
-    "updated": "2026-12-30T04:14:50Z",
-    "delays_today": 23767,
-    "delays_us": 8055,
-    "cancellations_today": 1133,
-    "cancellations_us": 555,
+    "updated": "2026-12-30T04:26:03Z",
+    "delays_today": 23903,
+    "delays_us": 8128,
+    "cancellations_today": 1135,
+    "cancellations_us": 557,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
