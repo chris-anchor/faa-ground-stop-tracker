@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 06:55 UTC",
+  "generatedAt": "2026-12-30 07:07 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,9 +25,22 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-30T04:19:30Z",
+    "updated": "2026-12-30T06:59:41Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "LGA",
+        "reason": "Airport closure",
+        "start": "2026-12-30T06:56:00Z",
+        "reopen": "2026-12-30T11:00:00Z"
+      },
+      {
+        "airport": "SNA",
+        "reason": "Airport closure",
+        "start": "2026-12-30T07:00:00Z",
+        "reopen": "2026-12-30T14:15:00Z"
+      }
+    ],
     "groundDelays": [
       {
         "airport": "LAS",
@@ -42,14 +55,14 @@
         "max": 981
       }
     ],
-    "itemCount": 7
+    "itemCount": 9
   },
   "flightaware": {
-    "updated": "2026-12-30T06:55:29Z",
-    "delays_today": 4363,
-    "delays_us": 379,
-    "cancellations_today": 333,
-    "cancellations_us": 131,
+    "updated": "2026-12-30T07:07:17Z",
+    "delays_today": 4608,
+    "delays_us": 404,
+    "cancellations_today": 337,
+    "cancellations_us": 133,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
