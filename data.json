@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 07:17 UTC",
+  "generatedAt": "2026-12-30 07:25 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -47,22 +47,16 @@
         "reason": "other",
         "average": 73.0,
         "max": 148
-      },
-      {
-        "airport": "SFO",
-        "reason": "wind",
-        "average": 325.0,
-        "max": 981
       }
     ],
-    "itemCount": 9
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2026-12-30T07:17:06Z",
-    "delays_today": 4608,
-    "delays_us": 404,
-    "cancellations_today": 338,
-    "cancellations_us": 133,
+    "updated": "2026-12-30T07:25:45Z",
+    "delays_today": 4849,
+    "delays_us": 423,
+    "cancellations_today": 340,
+    "cancellations_us": 134,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
