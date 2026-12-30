@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30 16:37 UTC",
+  "generatedAt": "2026-12-30 16:45 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-30T15:44:00Z",
-    "groundStops": [],
+    "updated": "2026-12-30T16:37:56Z",
+    "groundStops": [
+      {
+        "airport": "APF",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2026-12-30T17:45:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [
       {
@@ -36,13 +43,13 @@
         "max": 242
       }
     ],
-    "itemCount": 12
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-30T16:37:36Z",
-    "delays_today": 14831,
-    "delays_us": 2902,
-    "cancellations_today": 610,
+    "updated": "2026-12-30T16:45:16Z",
+    "delays_today": 15236,
+    "delays_us": 3063,
+    "cancellations_today": 613,
     "cancellations_us": 254,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
