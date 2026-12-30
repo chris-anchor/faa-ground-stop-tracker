@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30 13:53 UTC",
+  "generatedAt": "2026-12-30 14:00 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Active",
+    "groundStop": "Lifted",
     "risk": "High"
   },
   "hi": {
@@ -25,38 +25,32 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-30T13:28:42Z",
-    "groundStops": [
-      {
-        "airport": "EWR",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2026-12-30T14:30:00Z"
-      }
-    ],
+    "updated": "2026-12-30T13:53:34Z",
+    "groundStops": [],
     "airportClosures": [
       {
         "airport": "SNA",
         "reason": "Airport closure",
         "start": "2026-12-30T07:00:00Z",
         "reopen": "2026-12-30T14:15:00Z"
-      },
-      {
-        "airport": "SUN",
-        "reason": "Airport closure",
-        "start": "2026-12-30T07:37:00Z",
-        "reopen": "2026-12-30T14:00:00Z"
       }
     ],
-    "groundDelays": [],
+    "groundDelays": [
+      {
+        "airport": "SFO",
+        "reason": "wind",
+        "average": 100.0,
+        "max": 242
+      }
+    ],
     "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-30T13:53:00Z",
+    "updated": "2026-12-30T14:00:17Z",
     "delays_today": 11418,
     "delays_us": 1447,
-    "cancellations_today": 526,
-    "cancellations_us": 210,
+    "cancellations_today": 533,
+    "cancellations_us": 213,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
