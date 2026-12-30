@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 14:13 UTC",
+  "generatedAt": "2026-12-30 14:23 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -27,14 +27,7 @@
   "nas": {
     "updated": "2026-12-30T13:53:34Z",
     "groundStops": [],
-    "airportClosures": [
-      {
-        "airport": "SNA",
-        "reason": "Airport closure",
-        "start": "2026-12-30T07:00:00Z",
-        "reopen": "2026-12-30T14:15:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [
       {
         "airport": "SFO",
@@ -43,13 +36,13 @@
         "max": 242
       }
     ],
-    "itemCount": 15
+    "itemCount": 14
   },
   "flightaware": {
-    "updated": "2026-12-30T14:13:27Z",
-    "delays_today": 11903,
-    "delays_us": 1649,
-    "cancellations_today": 543,
+    "updated": "2026-12-30T14:23:54Z",
+    "delays_today": 12305,
+    "delays_us": 1821,
+    "cancellations_today": 544,
     "cancellations_us": 217,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
