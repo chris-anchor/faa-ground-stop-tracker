@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 13:12 UTC",
+  "generatedAt": "2026-12-31 13:22 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,16 +25,23 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2026-12-29T20:35:49Z",
+    "updated": "2026-12-31T13:16:37Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "TVC",
+        "reason": "Airport closure",
+        "start": "2026-12-31T13:14:00Z",
+        "reopen": "2026-12-31T15:00:00Z"
+      }
+    ],
     "groundDelays": [],
-    "itemCount": 5
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2026-12-31T13:12:51Z",
-    "delays_today": 9674,
-    "delays_us": 780,
+    "updated": "2026-12-31T13:22:34Z",
+    "delays_today": 9971,
+    "delays_us": 858,
     "cancellations_today": 373,
     "cancellations_us": 86,
     "source_url": "https://www.flightaware.com/live/cancelled/"
