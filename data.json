@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 11:11 UTC",
+  "generatedAt": "2027-01-01 11:19 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -34,23 +34,16 @@
         "end": "2027-01-01T12:15:00Z"
       }
     ],
-    "airportClosures": [
-      {
-        "airport": "IDA",
-        "reason": "EXC 15MIN \rPPR 118.5",
-        "start": "2027-01-01T03:23:00Z",
-        "reopen": "2027-01-01T14:00:00Z"
-      }
-    ],
+    "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 6
+    "itemCount": 5
   },
   "flightaware": {
-    "updated": "2027-01-01T11:11:18Z",
+    "updated": "2027-01-01T11:19:27Z",
     "delays_today": 7479,
     "delays_us": 364,
-    "cancellations_today": 411,
-    "cancellations_us": 125,
+    "cancellations_today": 420,
+    "cancellations_us": 127,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
