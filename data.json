@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 03:18 UTC",
+  "generatedAt": "2027-01-01 03:31 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,9 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T00:45:15Z",
+    "updated": "2027-01-01T03:25:13Z",
     "groundStops": [],
-    "airportClosures": [],
+    "airportClosures": [
+      {
+        "airport": "IDA",
+        "reason": "EXC 15MIN \rPPR 118.5",
+        "start": "2027-01-01T03:23:00Z",
+        "reopen": "2027-01-01T14:00:00Z"
+      }
+    ],
     "groundDelays": [
       {
         "airport": "SFO",
@@ -36,14 +43,14 @@
         "max": 119
       }
     ],
-    "itemCount": 7
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2027-01-01T03:18:19Z",
-    "delays_today": 18590,
+    "updated": "2027-01-01T03:31:16Z",
+    "delays_today": 18654,
     "delays_us": 0,
-    "cancellations_today": 638,
-    "cancellations_us": 178,
+    "cancellations_today": 644,
+    "cancellations_us": 179,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
