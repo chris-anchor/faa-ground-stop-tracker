@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 18:59 UTC",
+  "generatedAt": "2027-01-01 19:09 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T18:46:01Z",
+    "updated": "2027-01-01T19:06:00Z",
     "groundStops": [
       {
         "airport": "BZN",
@@ -43,14 +43,14 @@
         "max": 903
       }
     ],
-    "itemCount": 6
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2027-01-01T18:59:14Z",
-    "delays_today": 14483,
-    "delays_us": 2291,
-    "cancellations_today": 754,
-    "cancellations_us": 292,
+    "updated": "2027-01-01T19:09:40Z",
+    "delays_today": 14814,
+    "delays_us": 2411,
+    "cancellations_today": 758,
+    "cancellations_us": 293,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
