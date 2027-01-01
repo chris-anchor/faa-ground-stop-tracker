@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01 15:27 UTC",
+  "generatedAt": "2027-01-01 15:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,17 +25,24 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T14:54:00Z",
-    "groundStops": [],
+    "updated": "2027-01-01T15:30:18Z",
+    "groundStops": [
+      {
+        "airport": "LAS",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2027-01-01T16:30:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [],
-    "itemCount": 7
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2027-01-01T15:27:06Z",
+    "updated": "2027-01-01T15:36:24Z",
     "delays_today": 11270,
     "delays_us": 1006,
-    "cancellations_today": 537,
+    "cancellations_today": 541,
     "cancellations_us": 148,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
