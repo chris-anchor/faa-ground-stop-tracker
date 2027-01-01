@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 19:33 UTC",
+  "generatedAt": "2027-01-01 19:41 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -28,12 +28,6 @@
     "updated": "2027-01-01T19:25:03Z",
     "groundStops": [
       {
-        "airport": "BZN",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2027-01-01T19:45:00Z"
-      },
-      {
         "airport": "SAN",
         "reason": "Ground stop",
         "scope": "ALL",
@@ -49,7 +43,7 @@
         "max": 903
       }
     ],
-    "itemCount": 9
+    "itemCount": 8
   },
   "flightaware": {
     "updated": "2027-01-01T19:33:33Z",
