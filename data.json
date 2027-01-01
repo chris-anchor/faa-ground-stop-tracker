@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01 16:27 UTC",
+  "generatedAt": "2027-01-01 16:36 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
     "delays": "10,300+ / 1,400+",
     "fuelEmergencies": "0",
-    "groundStop": "Lifted",
+    "groundStop": "Active",
     "risk": "High"
   },
   "hi": {
@@ -25,8 +25,15 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T16:04:40Z",
-    "groundStops": [],
+    "updated": "2027-01-01T16:34:42Z",
+    "groundStops": [
+      {
+        "airport": "LAS",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2027-01-01T17:45:00Z"
+      }
+    ],
     "airportClosures": [],
     "groundDelays": [
       {
