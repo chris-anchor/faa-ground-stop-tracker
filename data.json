@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 04:45 UTC",
+  "generatedAt": "2027-01-01 04:52 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -35,18 +35,11 @@
         "reopen": "2027-01-01T14:00:00Z"
       }
     ],
-    "groundDelays": [
-      {
-        "airport": "SFO",
-        "reason": "low ceilings",
-        "average": 48.0,
-        "max": 119
-      }
-    ],
-    "itemCount": 7
+    "groundDelays": [],
+    "itemCount": 6
   },
   "flightaware": {
-    "updated": "2027-01-01T04:45:14Z",
+    "updated": "2027-01-01T04:52:43Z",
     "delays_today": 18875,
     "delays_us": 0,
     "cancellations_today": 666,
