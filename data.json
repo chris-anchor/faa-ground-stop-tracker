@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 23:36 UTC",
+  "generatedAt": "2027-01-01 23:43 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,19 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T23:27:38Z",
+    "updated": "2027-01-01T23:39:27Z",
     "groundStops": [
       {
         "airport": "BZN",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2027-01-02T00:30:00Z"
+      },
+      {
+        "airport": "FLL",
+        "reason": "Ground stop",
+        "scope": "ALL",
+        "end": "2027-01-02T01:30:00Z"
       },
       {
         "airport": "SAN",
@@ -58,11 +64,11 @@
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2027-01-01T23:36:29Z",
-    "delays_today": 18451,
-    "delays_us": 4086,
-    "cancellations_today": 925,
-    "cancellations_us": 365,
+    "updated": "2027-01-01T23:43:58Z",
+    "delays_today": 18646,
+    "delays_us": 4197,
+    "cancellations_today": 956,
+    "cancellations_us": 391,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
