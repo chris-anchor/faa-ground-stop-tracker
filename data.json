@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 22:09 UTC",
+  "generatedAt": "2027-01-01 22:17 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,19 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T22:06:50Z",
+    "updated": "2027-01-01T22:16:26Z",
     "groundStops": [
       {
         "airport": "FLL",
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2027-01-01T23:15:00Z"
-      },
-      {
-        "airport": "SAN",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2027-01-01T22:45:00Z"
       }
     ],
     "airportClosures": [],
@@ -47,16 +41,22 @@
         "reason": "wind",
         "average": 274.0,
         "max": 903
+      },
+      {
+        "airport": "SAN",
+        "reason": "thunderstorms",
+        "average": 99.0,
+        "max": 243
       }
     ],
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2027-01-01T22:09:35Z",
+    "updated": "2027-01-01T22:17:17Z",
     "delays_today": 17405,
     "delays_us": 3525,
-    "cancellations_today": 871,
-    "cancellations_us": 342,
+    "cancellations_today": 877,
+    "cancellations_us": 345,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
