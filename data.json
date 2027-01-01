@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 21:49 UTC",
+  "generatedAt": "2027-01-01 21:57 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T21:31:15Z",
+    "updated": "2027-01-01T21:40:00Z",
     "groundStops": [
       {
         "airport": "SAN",
@@ -43,7 +43,7 @@
         "max": 903
       }
     ],
-    "itemCount": 6
+    "itemCount": 7
   },
   "flightaware": {
     "updated": "2027-01-01T21:49:32Z",
