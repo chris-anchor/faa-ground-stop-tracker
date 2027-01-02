@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 16:06 UTC",
+  "generatedAt": "2027-01-02 16:14 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-02T15:58:00Z",
+    "updated": "2027-01-02T15:59:00Z",
     "groundStops": [
       {
         "airport": "EGE",
@@ -64,11 +64,11 @@
     "itemCount": 15
   },
   "flightaware": {
-    "updated": "2027-01-02T15:55:35Z",
-    "delays_today": 14911,
-    "delays_us": 2145,
-    "cancellations_today": 1786,
-    "cancellations_us": 236,
+    "updated": "2027-01-02T16:14:57Z",
+    "delays_today": 15302,
+    "delays_us": 2266,
+    "cancellations_today": 1818,
+    "cancellations_us": 240,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
