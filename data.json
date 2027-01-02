@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 23:58 UTC",
+  "generatedAt": "2027-01-02 00:27 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-01T23:39:27Z",
+    "updated": "2027-01-02T00:12:59Z",
     "groundStops": [
       {
         "airport": "BZN",
@@ -38,12 +38,6 @@
         "reason": "Ground stop",
         "scope": "ALL",
         "end": "2027-01-02T01:30:00Z"
-      },
-      {
-        "airport": "SAN",
-        "reason": "Ground stop",
-        "scope": "ALL",
-        "end": "2027-01-02T00:15:00Z"
       }
     ],
     "airportClosures": [],
@@ -57,18 +51,18 @@
       {
         "airport": "SAN",
         "reason": "thunderstorms",
-        "average": 99.0,
-        "max": 243
+        "average": 101.0,
+        "max": 818
       }
     ],
     "itemCount": 9
   },
   "flightaware": {
-    "updated": "2027-01-01T23:58:43Z",
-    "delays_today": 18646,
-    "delays_us": 4197,
-    "cancellations_today": 972,
-    "cancellations_us": 397,
+    "updated": "2027-01-02T00:27:46Z",
+    "delays_today": 19026,
+    "delays_us": 4355,
+    "cancellations_today": 997,
+    "cancellations_us": 410,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
