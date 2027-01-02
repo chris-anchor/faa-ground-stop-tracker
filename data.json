@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 15:24 UTC",
+  "generatedAt": "2027-01-02 15:32 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-02T15:15:00Z",
+    "updated": "2027-01-02T15:24:32Z",
     "groundStops": [
       {
         "airport": "EGE",
@@ -49,20 +49,26 @@
         "max": 233
       },
       {
+        "airport": "MTJ",
+        "reason": "airport volume",
+        "average": 61.0,
+        "max": 119
+      },
+      {
         "airport": "RIL",
         "reason": "airport volume",
         "average": 386.0,
         "max": 705
       }
     ],
-    "itemCount": 10
+    "itemCount": 11
   },
   "flightaware": {
-    "updated": "2027-01-02T15:24:50Z",
+    "updated": "2027-01-02T15:32:48Z",
     "delays_today": 14531,
     "delays_us": 1988,
-    "cancellations_today": 1624,
-    "cancellations_us": 226,
+    "cancellations_today": 1756,
+    "cancellations_us": 232,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
