@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 13:48 UTC",
+  "generatedAt": "2027-01-02 13:55 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,10 +25,16 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-02T11:31:32Z",
+    "updated": "2027-01-02T13:49:41Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
+      {
+        "airport": "EGE",
+        "reason": "airport volume",
+        "average": 103.0,
+        "max": 321
+      },
       {
         "airport": "RIL",
         "reason": "airport volume",
@@ -36,14 +42,14 @@
         "max": 705
       }
     ],
-    "itemCount": 6
+    "itemCount": 7
   },
   "flightaware": {
-    "updated": "2027-01-02T13:48:22Z",
+    "updated": "2027-01-02T13:55:33Z",
     "delays_today": 12507,
     "delays_us": 1398,
-    "cancellations_today": 1346,
-    "cancellations_us": 202,
+    "cancellations_today": 1356,
+    "cancellations_us": 203,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
