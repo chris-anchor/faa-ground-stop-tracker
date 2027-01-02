@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 00:44 UTC",
+  "generatedAt": "2027-01-02 00:52 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,13 +25,13 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-02T00:12:59Z",
+    "updated": "2027-01-02T00:46:54Z",
     "groundStops": [
       {
         "airport": "FLL",
         "reason": "Ground stop",
         "scope": "ALL",
-        "end": "2027-01-02T01:30:00Z"
+        "end": "2027-01-02T02:30:00Z"
       }
     ],
     "airportClosures": [],
@@ -52,11 +52,11 @@
     "itemCount": 8
   },
   "flightaware": {
-    "updated": "2027-01-02T00:44:52Z",
+    "updated": "2027-01-02T00:52:58Z",
     "delays_today": 19200,
     "delays_us": 4443,
-    "cancellations_today": 1016,
-    "cancellations_us": 417,
+    "cancellations_today": 1023,
+    "cancellations_us": 420,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
