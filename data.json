@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 13:55 UTC",
+  "generatedAt": "2027-01-02 14:05 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-02T13:49:41Z",
+    "updated": "2027-01-02T13:55:39Z",
     "groundStops": [],
     "airportClosures": [],
     "groundDelays": [
@@ -36,20 +36,26 @@
         "max": 321
       },
       {
+        "airport": "HDN",
+        "reason": "airport volume",
+        "average": 117.0,
+        "max": 233
+      },
+      {
         "airport": "RIL",
         "reason": "airport volume",
         "average": 386.0,
         "max": 705
       }
     ],
-    "itemCount": 7
+    "itemCount": 8
   },
   "flightaware": {
-    "updated": "2027-01-02T13:55:33Z",
-    "delays_today": 12507,
-    "delays_us": 1398,
-    "cancellations_today": 1356,
-    "cancellations_us": 203,
+    "updated": "2027-01-02T14:05:40Z",
+    "delays_today": 12897,
+    "delays_us": 1510,
+    "cancellations_today": 1372,
+    "cancellations_us": 204,
     "source_url": "https://www.flightaware.com/live/cancelled/"
   }
 }
