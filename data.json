@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 15:55 UTC",
+  "generatedAt": "2027-01-02 16:06 UTC",
   "us": {
     "status": "WARNING",
     "diversions": "600",
@@ -25,7 +25,7 @@
     "risk": "Moderate"
   },
   "nas": {
-    "updated": "2027-01-02T15:52:07Z",
+    "updated": "2027-01-02T15:58:00Z",
     "groundStops": [
       {
         "airport": "EGE",
@@ -61,7 +61,7 @@
         "max": 705
       }
     ],
-    "itemCount": 14
+    "itemCount": 15
   },
   "flightaware": {
     "updated": "2027-01-02T15:55:35Z",
